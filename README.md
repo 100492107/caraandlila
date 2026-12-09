@@ -1,4 +1,4 @@
-# Cara + Lila
+# Cara & Lila
 
 A consumer-facing creator storefront for **caraandlila.com**.
 
@@ -9,38 +9,30 @@ The public site is designed around two jobs:
 
 ## Pages
 
-- `index.html` — creator homepage
-- `shop.html` — storefront with creator/category filters
-- `products.js` — editable product catalogue
-- `styles.css` — shared visual system
-- `assets/cara-portrait.jpg`
-- `assets/lila-portrait.jpg`
-- `assets/cara-lifestyle.jpg`
-- `assets/lila-lifestyle.jpg`
-- `vercel.json` — static deployment config
+- `index.html`: home (hero, THE DEPOSIT, the cast, latest picks, The £20 Fix list)
+- `shop.html`: the picks, grouped by film or by category, newest first
+- `watch.html`: every episode, with links to the posts
+- `terms.html`, `privacy.html`, `cookies.html`: legal
+- `styles.css`, `site.js`: shared look and behaviour (no trackers, no outside requests)
+- `assets/site/`: compressed artwork; `assets/montserrat-800.ttf` is Montserrat ExtraBold (SIL Open Font Licence)
 
-## Product catalogue
+## The three files Joe edits
 
-The storefront deliberately does **not** invent products.
+1. **`config.js`**
+   - `amazonAssociate: true` only once you're accepted into Amazon Associates UK (it adds Amazon's required line to every footer).
+   - `emailFormAction`: the sign-up form address from your email tool. Until it's set, the sign-up shows "Opening soon" and collects nothing.
+2. **`episodes.js`**: paste each post's link once it's live. Until then the card says "Premieres Mon 14 Dec" and links to TikTok.
+3. **`products.js`**: don't edit it by hand. It's built from `caig-app/cl/products.csv`:
 
-Add a real product to `products.js` with:
+   ```
+   node scripts/build-picks.mjs
+   ```
 
-- `name`
-- `creator`
-- `category`
-- `description`
-- `image`
-- `price`
-- `platform`
-- `merchant`
-- `destinationUrl`
-- `disclosure`
-- `featured`
-- `active`
+   A product only appears when its status is `test` or `winner`, it has an `https://` link, a price and a `date_checked` (YYYY-MM-DD). Everything else is skipped and listed. Optional extra CSV columns: `category`, `series` (e.g. "THE DEPOSIT · Part 3") and `series_date`. Without them the shop falls back to `videos.csv`.
 
-Set `active: true` only when the destination is live and the product is genuinely being featured.
+## Publishing
 
-The same catalogue powers the homepage featured strip and the shop page, so one product entry is enough to surface it in both places.
+Vercel publishes the site automatically whenever `main` on GitHub changes. Pushing to `main` = going live. Review on a branch first.
 
 ## Social
 
@@ -55,13 +47,7 @@ Current public links:
 
 ## Public voice
 
-Cara and Lila speak in first person:
-
-- Cara: I / me / my
-- Lila: I / me / my
-- Together: we / us / our
-
-Keep internal business/AI strategy language out of the public-facing copy.
+The site speaks as the show (FLAT 4B PICTURES presents Cara & Lila), in plain British English. Cara and Lila are always labelled as AI-generated characters, and never claim to have used or reviewed a product. The show, the cast and the rules live in `caig-app/cl/show.md` and `caig-app/CLAUDE.md`.
 
 ## Commercial disclosure
 
