@@ -4,209 +4,123 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <meta name="theme-color" content="#120c05">
-<title>Cara &amp; Lila | Renting, played like a blockbuster</title>
-<meta name="description" content="Two flatmates, one freezing Manchester flat, every tiny renting problem played like a Hollywood film. Watch THE DEPOSIT and shop the £20 fixes. AI-generated characters.">
+<title>Cara &amp; Lila | Two broke besties gossiping about money</title>
+<meta name="description" content="Cara and Lila gossip about money so you finally get it: the stories behind the headlines, how companies get your money, and the basics nobody taught us. Free 10-minute money reset. AI-generated characters. Not financial advice.">
 <link rel="canonical" href="https://caraandlila.com/">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Cara &amp; Lila">
 <meta property="og:url" content="https://caraandlila.com/">
-<meta property="og:title" content="Cara &amp; Lila | Renting, played like a blockbuster">
-<meta property="og:description" content="Two flatmates, one freezing Manchester flat, every tiny renting problem played like a Hollywood film. Watch THE DEPOSIT and shop the £20 fixes. AI-generated characters.">
-<meta property="og:image" content="https://caraandlila.com/assets/site/og.jpg">
+<meta property="og:title" content="Cara &amp; Lila | Two broke besties gossiping about money">
+<meta property="og:description" content="The money stories nobody tells you, explained like gossip. Get the free 10-minute money reset.">
+<meta property="og:image" content="https://caraandlila.com/assets/site/og-money.jpg">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
-<meta property="og:image:alt" content="Cara and Lila, two AI-generated characters, smiling on their sofa">
+<meta property="og:image:alt" content="Cara and Lila, two AI-generated characters, whispering on a sofa">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:site" content="@CaraandLila">
 <link rel="icon" href="/favicon.svg" type="image/svg+xml">
 <link rel="preload" href="/assets/montserrat-800.ttf" as="font" type="font/ttf" crossorigin>
-<link rel="preload" as="image" href="/assets/site/hero-walk.webp" fetchpriority="high">
-<link rel="stylesheet" href="/styles.css">
 <script type="application/ld+json">
 {"@context":"https://schema.org","@graph":[
 {"@type":"WebSite","@id":"https://caraandlila.com/#website","url":"https://caraandlila.com/","name":"Cara & Lila","inLanguage":"en-GB"},
-{"@type":"Organization","@id":"https://caraandlila.com/#organization","name":"Cara & Lila","url":"https://caraandlila.com/","logo":"https://caraandlila.com/assets/site/og.jpg","description":"Cara and Lila are AI-generated characters in a comedy show about renting, with the £20 fixes from every film.","sameAs":["https://www.tiktok.com/@caraandlila","https://www.instagram.com/caraandlila/","https://www.youtube.com/@caraandlila","https://x.com/CaraandLila","https://www.facebook.com/caraanddlila/"]}
+{"@type":"Organization","@id":"https://caraandlila.com/#organization","name":"Cara & Lila","url":"https://caraandlila.com/","logo":"https://caraandlila.com/assets/site/duo.jpg","description":"Cara and Lila are AI-generated characters who explain money through gossip-style stories. General information, not financial advice.","sameAs":["https://www.tiktok.com/@caraandlila","https://www.instagram.com/caraandlila/","https://www.youtube.com/@caraandlila","https://x.com/CaraandLila","https://www.facebook.com/caraanddlila/"]}
 ]}
 </script>
+<style>
+@font-face { font-family: "Mont"; src: url("/assets/montserrat-800.ttf") format("truetype"); font-weight: 800; font-display: swap; }
+:root { --ink: #22160b; --night: #120c05; --paper: #fff8ec; --mustard: #f2b705; --blush: #f6bec4; --tomato: #e4572e; --soft: #6b5a48; --line: #eadfcc; }
+* { box-sizing: border-box; }
+html { -webkit-text-size-adjust: 100%; }
+body { margin: 0; background: var(--paper); color: var(--ink); font: 16px/1.5 system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; }
+a { color: inherit; }
+.skip { position: absolute; left: -9999px; }
+.skip:focus { left: 12px; top: 12px; background: #fff; padding: 8px 12px; z-index: 9; }
+.wrap { max-width: 560px; margin: 0 auto; padding: 0 20px; }
+.hero { background: radial-gradient(120% 90% at 50% 0%, #3a2611 0%, var(--night) 70%); color: var(--paper); text-align: center; padding: 40px 0 56px; }
+.duo { width: 132px; height: 132px; border-radius: 50%; border: 5px solid var(--mustard); object-fit: cover; display: block; margin: 0 auto 18px; }
+h1 { font: 800 clamp(28px, 8vw, 38px)/1.05 "Mont", system-ui, sans-serif; margin: 0 0 10px; letter-spacing: -.01em; }
+h1 em { font-style: normal; color: var(--mustard); }
+.lede { margin: 0 auto; max-width: 36ch; color: #f1e4cf; }
+.label { display: inline-block; margin-top: 14px; font-size: 12.5px; color: var(--blush); }
+.card { background: #fff; border: 1px solid var(--line); border-radius: 20px; padding: 22px; margin: -32px 0 18px; position: relative; box-shadow: 0 10px 30px rgba(34, 22, 11, .08); }
+.kicker { font: 800 12px "Mont", system-ui, sans-serif; letter-spacing: .12em; text-transform: uppercase; color: var(--tomato); margin: 0 0 6px; }
+h2 { font: 800 24px/1.1 "Mont", system-ui, sans-serif; margin: 0 0 8px; }
+.card p { margin: 0 0 14px; }
+.signup { display: flex; gap: 8px; flex-wrap: wrap; }
+.signup input { flex: 1 1 200px; min-width: 0; font: inherit; padding: 13px 14px; border: 2px solid var(--ink); border-radius: 12px; background: var(--paper); }
+.signup button { flex: 0 0 auto; font: 800 15px "Mont", system-ui, sans-serif; padding: 13px 18px; border: 0; border-radius: 12px; background: var(--mustard); color: var(--ink); cursor: pointer; }
+.signup button:disabled, .signup input:disabled { opacity: .6; cursor: default; }
+.fine { font-size: 13px; color: var(--soft); margin: 10px 0 0 !important; }
+.links { display: grid; gap: 10px; margin: 0 0 18px; }
+.links a { display: flex; align-items: center; justify-content: space-between; gap: 12px; background: #fff; border: 1px solid var(--line); border-radius: 16px; padding: 15px 18px; text-decoration: none; font-weight: 600; }
+.links a span { color: var(--soft); font-weight: 400; font-size: 14px; }
+.links a:hover, .links a:focus-visible { border-color: var(--ink); }
+.what { background: var(--blush); border-radius: 20px; padding: 20px 22px; margin: 0 0 18px; }
+.what ul { margin: 6px 0 0; padding-left: 20px; }
+.what li { margin: 4px 0; }
+footer { border-top: 1px solid var(--line); padding: 22px 0 40px; font-size: 13.5px; color: var(--soft); }
+footer p { margin: 0 0 10px; }
+footer b { color: var(--ink); }
+footer nav { display: flex; gap: 16px; flex-wrap: wrap; margin-top: 12px; }
+</style>
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
-<header class="site-header">
-  <a class="logo" href="/" aria-label="Cara and Lila, home">Cara <span class="amp">&amp;</span> Lila</a>
-  <nav class="nav" aria-label="Main">
-    <a href="/watch">Watch</a>
-    <a href="/shop">Shop</a>
-    <a href="/#fixlist">The £20 Fix list</a>
-  </nav>
-  <a class="btn btn-mustard header-cta" href="/shop">Shop the kit</a>
-</header>
-<main id="main">
-  <section class="hero" aria-labelledby="hero-title">
-    <div class="hero-media">
-      <img src="/assets/site/hero-walk.webp" alt="Cara and Lila walking down the dark hallway of Flat 4B, ready for the job" width="1100" height="1956" fetchpriority="high">
-    </div>
-    <div class="wrap hero-inner">
-      <div class="hero-top">
-        <span class="kicker presents">Flat 4B Pictures presents</span>
-        <span class="chip chip-ai">AI-generated characters</span>
-      </div>
-      <h1 id="hero-title">Cara <span class="amp">&amp;</span><br>Lila</h1>
-      <p class="hero-lede">Two flatmates. One freezing Manchester flat. Every tiny renting problem, played like a blockbuster. <b>And the £20 fixes from every film.</b></p>
-      <div class="hero-ctas">
-        <a class="btn btn-mustard" href="/shop">Shop the kit</a>
-        <a class="btn btn-ghost" href="#watch">Watch the show</a>
-      </div>
-      <div class="hero-follow">
-        <span class="kicker">Follow the show</span>
-        <div class="socials" data-socials></div>
-      </div>
-    </div>
-  </section>
-  <section class="section section-dark" id="watch" aria-labelledby="watch-title">
-    <div class="wrap">
-      <div class="section-head">
-        <span class="season">Now showing · Season 1</span>
-        <h2 class="series-title" id="watch-title">The Deposit</h2>
-        <p>A heist film to get £1,200 back off a landlord nobody has ever seen. Four parts. Each one stands on its own.</p>
-      </div>
-      <div class="ep-rail" data-episodes></div>
-      <p class="rail-note">Swipe for all four parts →</p>
-      <div class="season-foot">
-        <a class="btn btn-mustard" href="/watch">All episodes</a>
-        <a class="btn btn-ghost" href="https://www.tiktok.com/@caraandlila" target="_blank" rel="noopener">Follow on TikTok</a>
-      </div>
-    </div>
-  </section>
-  <section class="section" id="crew" aria-labelledby="crew-title">
-    <div class="wrap">
-      <div class="section-head">
-        <span class="kicker">The cast</span>
-        <h2 id="crew-title">The crew of Flat 4B</h2>
-        <p>They disagree about things. Never about each other.</p>
-      </div>
-      <div class="crew">
-        <article class="crew-card crew-cara">
-          <img src="/assets/site/cara-full.webp" alt="Cara in her mustard hoodie with a tape measure" width="506" height="900" loading="lazy">
-          <div class="crew-copy">
-            <span class="crew-role">The engineer</span>
-            <h3>Cara</h3>
-            <p>Did one year of mechanical engineering. Has tracked every penny since 2019 in THE LEDGER. Calls the boiler Graham.</p>
-            <p class="crew-quote">“Does it work? Then it's beautiful.”</p>
-          </div>
-        </article>
-        <article class="crew-card crew-lila">
-          <img src="/assets/site/lila-full.webp" alt="Lila in her blush knit with her notebook" width="506" height="900" loading="lazy">
-          <div class="crew-copy">
-            <span class="crew-role">The face</span>
-            <h3>Lila</h3>
-            <p>Saturdays in a candle shop. Narrates herself in the third person under stress. The only one who can phone Dev.</p>
-            <p class="crew-quote">“It's not a candle, it's an atmosphere.”</p>
-          </div>
-        </article>
-        <div class="crew-minor">
-          <article class="minor minor-dev">
-            <p class="dev-text"><small>Dev (landlord)</small>Especially the carpet x</p>
-            <h3>Dev</h3>
-            <p>The landlord. Three years. Never seen. Signs every text “x”.</p>
-          </article>
-          <article class="minor minor-biscuit">
-            <img src="/assets/site/biscuit-window.webp" alt="Biscuit, the ginger cat from next door, staring in through the window at night" loading="lazy">
-            <div class="minor-copy">
-              <h3>Biscuit</h3>
-              <p>Next door's cat. Lets himself in. Sees everything.</p>
-            </div>
-          </article>
-        </div>
-      </div>
-    </div>
-  </section>
-  <section class="section" id="picks" style="padding-top:0" aria-labelledby="picks-title">
-    <div class="wrap">
-      <div class="section-head head-row">
-        <div style="display:flex;flex-direction:column;gap:12px">
-          <span class="kicker">The kit</span>
-          <h2 id="picks-title">Shop the fixes</h2>
-          <p>The products from the films, in one place. Each one links to the exact item shown, with the price and the day we checked it.</p>
-        </div>
-        <a class="btn btn-ink" href="/shop">Enter the shop</a>
-      </div>
-      <div data-picks-preview="4"></div>
-    </div>
-  </section>
-  <section class="fixlist section" id="fixlist" aria-labelledby="fixlist-title">
-  <div class="wrap fixlist-inner">
-    <div>
-      <p class="kicker">Free · The £20 Fix list</p>
-      <h2 id="fixlist-title">25 rental-friendly fixes under £20</h2>
-      <p class="lede">Get the free guide, then one email a week with the best finds from Flat 4B.</p>
-      <!-- PLACEHOLDER: no email tool connected yet. Set emailFormAction in config.js to switch this on. -->
-      <form class="signup" data-signup>
-        <label class="skip" for="email-home">Your email</label>
-        <input id="email-home" type="email" name="email" autocomplete="email" placeholder="you@example.com" required>
-        <button class="btn btn-ink" type="submit">Send me the list</button>
-      </form>
-      <p class="signup-note" data-signup-note>We'll only use your email to send the list and the weekly finds. See our <a href="/privacy">privacy policy</a>.</p>
-    </div>
-    <div class="pdf" aria-hidden="true">
-      <span class="kicker">Cara &amp; Lila</span>
-      <strong>25 fixes <span>under £20</span></strong>
-      <ul><li></li><li></li><li></li><li></li><li></li><li></li></ul>
-      <span class="pdf-foot">Rental-friendly · Free PDF</span>
-    </div>
+<header class="hero">
+  <div class="wrap">
+    <img class="duo" src="/assets/site/duo.jpg" width="132" height="132" alt="Cara and Lila, two AI-generated characters, cheek to cheek">
+    <h1>Two broke besties gossiping about <em>money</em></h1>
+    <p class="lede">The money stories nobody tells you, explained like gossip. So you finally get it.</p>
+    <span class="label">AI-generated characters · Not financial advice</span>
   </div>
-</section>
+</header>
+
+<main id="main" class="wrap">
+  <section class="card" id="reset" aria-labelledby="reset-title">
+    <p class="kicker">Free checklist</p>
+    <h2 id="reset-title">The 10-minute money reset</h2>
+    <p>Ten one-minute jobs that make you less scared of your banking app. Plus one money story a week, told like gossip.</p>
+    <form class="signup" data-signup>
+      <label class="skip" for="email">Your email</label>
+      <input id="email" type="email" name="email" autocomplete="email" placeholder="you@example.com" required>
+      <button type="submit">Send it to me</button>
+    </form>
+    <p class="fine" data-signup-note>We'll email you the checklist and about one email a week. Unsubscribe any time. See our <a href="/privacy">privacy notice</a>.</p>
+  </section>
+
+  <nav class="links" aria-label="Watch Cara and Lila">
+    <a href="https://www.tiktok.com/@caraandlila" target="_blank" rel="noopener">TikTok <span>the newest stories first</span></a>
+    <a href="https://www.instagram.com/caraandlila/" target="_blank" rel="noopener">Instagram <span>reels</span></a>
+    <a href="https://www.youtube.com/@caraandlila" target="_blank" rel="noopener">YouTube <span>Shorts</span></a>
+    <a href="https://x.com/CaraandLila" target="_blank" rel="noopener">X <span>@CaraandLila</span></a>
+    <a href="https://www.facebook.com/caraanddlila/" target="_blank" rel="noopener">Facebook <span>reels</span></a>
+  </nav>
+
+  <section class="what" aria-labelledby="what-title">
+    <h2 id="what-title" style="font-size:19px">What we gossip about</h2>
+    <ul>
+      <li>The drama behind money stories: collapses, scandals, bubbles</li>
+      <li>How companies price things and get your money</li>
+      <li>The basics nobody taught us: interest, inflation, investing, fees</li>
+    </ul>
+  </section>
 </main>
-<footer class="site-footer">
-  <div class="wrap footer-grid">
-    <div>
-      <a class="logo" href="/">Cara <span class="amp">&amp;</span> Lila</a>
-      <p class="footer-tag">Two flatmates, one freezing Manchester flat, and the £20 fixes from every film.</p>
-      <nav class="footer-links" aria-label="Footer">
-        <a href="/watch">Watch</a>
-        <a href="/shop">Shop</a>
-        <a href="/#fixlist">The £20 Fix list</a>
-        <a href="/terms">Terms</a>
-        <a href="/privacy">Privacy</a>
-        <a href="/cookies">Cookies</a>
-      </nav>
-    </div>
-    <div>
-      <p class="kicker" style="color:var(--mustard);margin-bottom:12px">Follow the show</p>
-      <div class="socials" data-socials data-labels></div>
-    </div>
-    <div class="disclosures">
-      <p><b>AI-generated characters.</b> Cara, Lila, Dev and Biscuit are AI-generated characters, not real people. They never claim to have used or reviewed a product.</p>
-      <p><b>Ads and affiliate links.</b> Product links are affiliate links and are labelled “Ad”. If you buy through one, we may earn a commission at no extra cost to you. Prices and stock can change after we check them.</p>
-      <p data-amazon-line hidden></p>
-      <p class="copyright">© <span data-year>2026</span> Cara &amp; Lila</p>
-    </div>
+
+<footer>
+  <div class="wrap">
+    <p><b>AI-generated characters.</b> Cara and Lila aren't real people, and they're not financial advisers.</p>
+    <p><b>Not financial advice.</b> Everything here is general information to help you understand money. We never tell you what to buy, sell or invest in. Facts are checked on the day each video is made, and things change.</p>
+    <p><b>Ads and affiliate links.</b> If we ever link to a product we earn from, it's labelled "Ad". If you buy through it, we may earn a commission at no extra cost to you.</p>
+    <p data-amazon-line hidden></p>
+    <nav aria-label="Legal">
+      <a href="/terms">Terms</a>
+      <a href="/privacy">Privacy</a>
+      <a href="/cookies">Cookies</a>
+    </nav>
+    <p style="margin-top:12px">© <span data-year>2026</span> Cara &amp; Lila</p>
   </div>
 </footer>
-<nav class="mobile-bar" aria-label="Quick links">
-  <a href="/watch"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M8 5.5v13l10.5-6.5L8 5.5z"/></svg>Watch</a>
-  <a href="/shop"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M5 8h14l-1 12H6L5 8z"/><path d="M9 8a3 3 0 0 1 6 0"/></svg>Shop</a>
-  <a href="/#fixlist"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg>Fix list</a>
-</nav>
-<template id="picks-empty">
-  <div class="empty">
-    <div class="empty-img">
-      <img src="/assets/site/biscuit.webp" alt="Biscuit the cat, judging" loading="lazy">
-      <span class="stamp">Being checked</span>
-    </div>
-    <div class="empty-copy">
-      <p class="kicker" style="color:var(--mustard)">Shop opening soon</p>
-      <h3>Biscuit is guarding the kit.</h3>
-      <p>A product only goes up here once its price and link have been checked by hand, on the day. The first picks land soon.</p>
-      <div class="empty-actions">
-        <a class="btn btn-mustard" href="/#fixlist">Get the £20 Fix list</a>
-        <a class="btn btn-ghost" href="https://www.tiktok.com/@caraandlila" target="_blank" rel="noopener">Follow on TikTok</a>
-      </div>
-    </div>
-  </div>
-</template>
 <script src="/config.js"></script>
-<script src="/episodes.js"></script>
-<script src="/products.js"></script>
 <script src="/site.js"></script>
 <script src="/cookie-consent.js"></script>
 </body>
