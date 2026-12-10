@@ -78,14 +78,9 @@ footer nav { display: flex; gap: 16px; flex-wrap: wrap; margin-top: 12px; }
 <main id="main" class="wrap">
   <section class="card" id="reset" aria-labelledby="reset-title">
     <p class="kicker">Free checklist</p>
-    <h2 id="reset-title">The 10-minute money reset</h2>
-    <p>Ten one-minute jobs that make you less scared of your banking app. Then one money trick a week: the useful kind.</p>
-    <form class="signup" data-signup>
-      <label class="skip" for="email">Your email</label>
-      <input id="email" type="email" name="email" autocomplete="email" placeholder="you@example.com" required>
-      <button type="submit">Send it to me</button>
-    </form>
-    <p class="fine" data-signup-note>We'll email you the checklist and about one email a week. Unsubscribe any time. See our <a href="/privacy">privacy notice</a>.</p>
+    <h2 id="reset-title" class="skip">The 10-minute money reset</h2>
+    <div class="sender-form-field" data-sender-form-id="229e626e1b46f1728RI"></div>
+    <p class="fine">Free. Unsubscribe any time. See our <a href="/privacy">privacy notice</a>.</p>
   </section>
 
   <nav class="links" aria-label="Watch Cara and Lila">
@@ -123,5 +118,6 @@ footer nav { display: flex; gap: 16px; flex-wrap: wrap; margin-top: 12px; }
 <script src="/config.js"></script>
 <script src="/site.js"></script>
 <script src="/cookie-consent.js"></script>
+<script src="/sender-form.js" async></script>
 </body>
 </html>
