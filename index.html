@@ -4,14 +4,14 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <meta name="theme-color" content="#ffffff">
-<title>Cara &amp; Lila | Money gossip, with receipts</title>
-<meta name="description" content="Two AI-made flatmates telling the money stories everyone half-heard about: the bank that vanished overnight, the exchange that paid people back and still left them short. Every number checked. Not financial advice.">
+<title>Cara &amp; Lila | You’re not bad with money. Nobody explained it.</title>
+<meta name="description" content="Cara and Lila explain how money actually works the way a best friend tells you gossip: the scandals, the tricks companies use on you, and the basics school skipped. No lecture, no shame. Free 10-minute money check. AI-generated characters. Not financial advice.">
 <link rel="canonical" href="https://caraandlila.com/">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Cara &amp; Lila">
 <meta property="og:url" content="https://caraandlila.com/">
-<meta property="og:title" content="Cara &amp; Lila | Money gossip, with receipts">
-<meta property="og:description" content="The bank that vanished overnight. The exchange that paid 119% and still left people short. Money stories, every number checked.">
+<meta property="og:title" content="You’re not bad with money. Nobody explained it.">
+<meta property="og:description" content="Money, explained like gossip. The scandals, the tricks, the basics school skipped. Free 10-minute money check.">
 <meta property="og:image" content="https://caraandlila.com/assets/site/og-money.jpg">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
@@ -34,94 +34,123 @@
 :root { --ink: #0b0b0b; --paper: #ffffff; --pink: #ff2e88; --pink-deep: #d1005f; --pink-soft: #ffe4f0; --red: #ff3b30; --soft: #555; --line: #e4e4e4;
   --serif: "DM Serif Display", Georgia, "Times New Roman", serif; --sans: Inter, system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; }
 * { box-sizing: border-box; }
-html { -webkit-text-size-adjust: 100%; scroll-behavior: smooth; }
-body { margin: 0; background: var(--paper); color: var(--ink); font: 16px/1.6 var(--sans); }
+html { -webkit-text-size-adjust: 100%; scroll-behavior: smooth; scroll-padding-top: 72px; }
+body { margin: 0; background: var(--paper); color: var(--ink); font: 17px/1.6 var(--sans); }
 a { color: inherit; }
 img { max-width: 100%; height: auto; display: block; }
 .skip { position: absolute; left: -9999px; }
 .skip:focus { left: 12px; top: 12px; background: #fff; padding: 8px 12px; z-index: 9; }
 .wrap { max-width: 1080px; margin: 0 auto; padding: 0 max(20px, env(safe-area-inset-left)); }
-.narrow { max-width: 640px; }
+.narrow { max-width: 680px; }
 h1, h2, h3 { font-family: var(--serif); font-weight: 400; letter-spacing: -.01em; margin: 0; }
+h2 { font-size: clamp(34px, 8.5vw, 52px); line-height: 1.04; margin-bottom: 16px; }
+h2 em, h1 em { color: var(--pink); }
+p { margin: 0 0 14px; }
 .caps { font: 800 12px/1.2 var(--sans); letter-spacing: .14em; text-transform: uppercase; }
+.kicker { color: var(--pink-deep); margin: 0 0 12px; }
+section { padding: 56px 0; }
+.rule { border-top: 4px solid var(--ink); }
 
-/* nameplate, like the top of a magazine cover */
-.top { padding-top: env(safe-area-inset-top); }
-.dateline { display: flex; justify-content: space-between; gap: 12px; padding: 12px 0 10px; border-bottom: 1px solid var(--ink); }
-.dateline a { color: var(--pink-deep); text-decoration: none; }
-.nameplate { font: 400 clamp(64px, 19vw, 168px)/.9 var(--serif); text-align: center; margin: 14px 0 6px; letter-spacing: -.03em; }
-.nameplate i { color: var(--pink); }
-.tagline { text-align: center; border-top: 4px solid var(--ink); border-bottom: 1px solid var(--ink); padding: 9px 0; margin-bottom: 28px; }
+/* bar */
+.bar { position: sticky; top: 0; z-index: 20; background: rgba(255,255,255,.96); border-bottom: 1px solid var(--ink); padding-top: env(safe-area-inset-top); }
+.bar .wrap { display: flex; justify-content: space-between; align-items: center; gap: 12px; height: 60px; }
+.logo { font: 400 26px/1 var(--serif); text-decoration: none; }
+.logo i { color: var(--pink); }
+.btn { display: inline-block; font: 800 14px var(--sans); letter-spacing: .04em; text-transform: uppercase; padding: 14px 22px; border-radius: 99px; background: var(--pink); color: var(--ink); text-decoration: none; border: 2px solid var(--ink); box-shadow: 4px 4px 0 var(--ink); text-align: center; }
+.btn:hover, .btn:focus-visible { background: #fff; }
+.btn.small { padding: 9px 14px; font-size: 12px; box-shadow: 3px 3px 0 var(--ink); }
+.link2 { display: inline-block; margin-left: 4px; padding: 14px 6px; font-weight: 700; }
 
-/* cover */
-.cover { display: grid; gap: 26px; padding-bottom: 40px; }
+/* hero */
+.hero { padding: 36px 0 56px; }
+.hero .wrap { display: grid; gap: 30px; }
+h1 { font-size: clamp(46px, 12.5vw, 84px); line-height: .98; margin-bottom: 18px; }
+.lede { font-size: 19px; max-width: 38ch; margin-bottom: 24px; }
+.actions { display: flex; flex-wrap: wrap; align-items: center; gap: 6px 10px; }
+.note { display: block; margin-top: 14px; font-size: 14px; color: var(--soft); }
 .shot { margin: 0; position: relative; }
-.shot img { width: 100%; aspect-ratio: 4 / 5; object-fit: cover; border: 2px solid var(--ink); }
-.shot figcaption { font-size: 13px; color: var(--soft); margin-top: 8px; }
-.bubble { position: absolute; left: 12px; top: 14px; background: #fff; font: italic 400 20px/1.15 var(--serif); padding: 10px 14px; border: 2px solid var(--ink); box-shadow: 4px 4px 0 var(--pink); max-width: 70%; }
-h1 { font-size: clamp(42px, 11vw, 72px); line-height: 1; margin-bottom: 18px; }
-h1 em { color: var(--pink); }
-.lede { font-size: 18px; margin: 0 0 22px; max-width: 36ch; }
-.lines { list-style: none; padding: 0; margin: 0 0 24px; border-top: 2px solid var(--ink); }
-.lines li { border-bottom: 1px solid var(--line); padding: 12px 0; }
-.lines a { text-decoration: none; display: block; }
-.lines b { display: block; font: 400 22px/1.15 var(--serif); }
-.lines span { display: block; color: var(--red); margin-bottom: 3px; }
-.lines a:hover b, .lines a:focus-visible b { color: var(--pink-deep); text-decoration: underline; }
-.cta { display: inline-block; font: 800 15px var(--sans); letter-spacing: .04em; text-transform: uppercase; padding: 15px 24px; border-radius: 99px; background: var(--pink); color: var(--ink); text-decoration: none; border: 2px solid var(--ink); box-shadow: 4px 4px 0 var(--ink); }
-.cta:hover, .cta:focus-visible { background: #fff; }
-.note { display: block; margin-top: 14px; font-size: 13px; color: var(--soft); }
+.shot img { width: 100%; aspect-ratio: 4 / 5; object-fit: cover; border: 2px solid var(--ink); box-shadow: 10px 10px 0 var(--pink); }
+.shot figcaption { font-size: 13px; color: var(--soft); margin-top: 16px; }
+.bubble { position: absolute; left: 12px; top: 14px; background: #fff; font: italic 400 20px/1.15 var(--serif); padding: 10px 14px; border: 2px solid var(--ink); max-width: 72%; }
 
-/* stories */
-.issue { border-top: 4px solid var(--ink); padding: 18px 0 8px; }
-.issue > .caps { margin: 0 0 22px; }
-.story { display: grid; gap: 18px; padding-bottom: 40px; margin-bottom: 36px; border-bottom: 1px solid var(--ink); }
-.story:last-child { border-bottom: 0; margin-bottom: 0; }
+/* recognition */
+.sound { background: var(--ink); color: #fff; }
+.sound h2 { color: #fff; }
+.checks { list-style: none; padding: 0; margin: 0 0 28px; display: grid; gap: 10px; }
+.checks li { border: 1px solid #333; padding: 14px 16px 14px 50px; position: relative; font-size: 18px; }
+.checks li::before { content: "✓"; position: absolute; left: 16px; top: 13px; font-weight: 900; color: var(--pink); font-size: 20px; }
+.big { font: 400 clamp(26px, 6vw, 34px)/1.2 var(--serif); margin: 0 0 12px; }
+.big b { color: var(--pink); font-weight: 400; }
+.sound .src { font-size: 13px; color: #a8a8a8; }
+
+/* the gap */
+.nots { display: grid; gap: 0; margin-top: 22px; border-top: 2px solid var(--ink); }
+.not { padding: 18px 0; border-bottom: 1px solid var(--line); }
+.not b { display: block; font: 400 26px/1.15 var(--serif); margin-bottom: 4px; }
+.not b s { color: var(--soft); text-decoration-thickness: 2px; }
+.not span { color: var(--soft); }
+
+/* how */
+.how { background: var(--pink-soft); }
+.steps { counter-reset: s; display: grid; gap: 16px; margin-top: 24px; }
+.step { background: #fff; border: 2px solid var(--ink); padding: 20px 20px 18px; }
+.step::before { counter-increment: s; content: counter(s); display: inline-grid; place-items: center; width: 40px; height: 40px; border-radius: 50%; background: var(--ink); color: #fff; font: 800 18px var(--sans); margin-bottom: 12px; }
+.step h3 { font-size: 26px; line-height: 1.1; margin-bottom: 6px; }
+.step p { margin: 0; color: var(--soft); }
+
+/* topics */
+.topics { display: grid; gap: 0; border-top: 2px solid var(--ink); margin-top: 22px; }
+.topic { padding: 16px 0; border-bottom: 1px solid var(--line); display: grid; grid-template-columns: 1fr; gap: 2px; }
+.topic b { font: 400 24px/1.2 var(--serif); }
+.topic span { color: var(--soft); }
+
+/* example */
+.story { display: grid; gap: 22px; margin-top: 10px; }
 .story img { width: 100%; aspect-ratio: 4 / 5; object-fit: cover; border: 2px solid var(--ink); }
-.story .caps { color: var(--red); margin: 0 0 8px; }
-.story h2 { font-size: clamp(32px, 8vw, 46px); line-height: 1.02; margin-bottom: 14px; }
-.story p { margin: 0 0 14px; }
-.story .for-you { background: var(--pink-soft); border-left: 6px solid var(--pink); padding: 14px 16px; margin: 18px 0 12px; }
-.story .for-you b { display: block; font: 800 12px/1.2 var(--sans); letter-spacing: .14em; text-transform: uppercase; margin-bottom: 6px; }
-.story .src { font-size: 13px; color: var(--soft); margin: 0; }
+.story .tag { color: var(--red); margin-bottom: 8px; }
+.story h3 { font-size: clamp(30px, 7.5vw, 40px); line-height: 1.04; margin-bottom: 14px; }
+.foryou { background: var(--pink-soft); border-left: 6px solid var(--pink); padding: 14px 16px; margin: 18px 0 12px; }
+.foryou b { display: block; font: 800 12px/1.2 var(--sans); letter-spacing: .14em; text-transform: uppercase; margin-bottom: 6px; }
+.src { font-size: 13px; color: var(--soft); margin: 0; }
 
-/* sign-up */
-.signup { background: var(--ink); color: #fff; padding: 40px 0; }
-.signup h2 { font-size: clamp(32px, 8vw, 44px); line-height: 1.05; margin-bottom: 10px; }
-.signup h2 em { color: var(--pink); }
-.signup p { color: #d6d6d6; margin: 0 0 20px; }
-.signup .card { background: #fff; color: var(--ink); border: 2px solid #fff; box-shadow: 8px 8px 0 var(--pink); padding: 20px; }
-.signup .fine { font-size: 13px; color: #bdbdbd; margin: 14px 0 0; }
-.signup .fine a { color: #fff; }
+/* rules */
+.rules { list-style: none; padding: 0; margin: 22px 0 0; display: grid; gap: 12px; }
+.rules li { border: 2px solid var(--ink); padding: 16px 18px; }
+.rules b { display: block; font: 400 22px/1.2 var(--serif); margin-bottom: 2px; }
+.rules span { color: var(--soft); font-size: 16px; }
 
 /* cast */
-.cast { padding: 40px 0 8px; }
-.cast h2 { font-size: 34px; margin-bottom: 18px; }
-.duo { display: grid; gap: 16px; }
-.who { display: grid; grid-template-columns: 112px 1fr; gap: 16px; align-items: start; }
-.who img { width: 112px; aspect-ratio: 1; object-fit: cover; border: 2px solid var(--ink); }
-.who h3 { font-size: 28px; line-height: 1; }
+.duo { display: grid; gap: 22px; margin-top: 22px; }
+.who { display: grid; grid-template-columns: 120px 1fr; gap: 16px; align-items: start; }
+.who img { width: 120px; aspect-ratio: 1; object-fit: cover; border: 2px solid var(--ink); }
+.who h3 { font-size: 30px; line-height: 1; }
 .who h3 span { font: 600 14px var(--sans); color: var(--soft); margin-left: 6px; }
-.who p { margin: 6px 0 0; font-size: 15px; }
-.who q { display: block; margin-top: 8px; font: italic 400 19px/1.25 var(--serif); quotes: "“" "”"; }
+.who p { margin: 6px 0 0; font-size: 16px; }
+.who q { display: block; margin-top: 8px; font: italic 400 20px/1.25 var(--serif); quotes: "“" "”"; }
 
-/* where to watch */
-.follow { padding: 32px 0; }
-.follow p { margin: 0 0 12px; }
-.follow nav { display: flex; flex-wrap: wrap; gap: 8px; }
-.follow nav a { border: 2px solid var(--ink); padding: 10px 16px; text-decoration: none; font-weight: 700; min-height: 48px; display: inline-flex; align-items: center; }
-.follow nav a:hover, .follow nav a:focus-visible { background: var(--pink); }
+/* offer */
+.offer { background: var(--ink); color: #fff; }
+.offer h2 { color: #fff; }
+.gets { list-style: none; padding: 0; margin: 0 0 26px; display: grid; gap: 10px; }
+.gets li { padding-left: 34px; position: relative; color: #e6e6e6; }
+.gets li::before { content: "→"; position: absolute; left: 0; color: var(--pink); font-weight: 900; }
+.gets b { color: #fff; }
+.card { background: #fff; color: var(--ink); border: 2px solid #fff; box-shadow: 8px 8px 0 var(--pink); padding: 8px 4px; }
+.offer .fine { font-size: 13px; color: #bdbdbd; margin: 16px 0 0; }
+.offer .fine a { color: #fff; }
 
-/* questions */
-.faq { padding: 16px 0 24px; }
-.faq h2 { font-size: 34px; margin-bottom: 12px; }
+/* faq */
 .faq details { border-bottom: 1px solid var(--line); }
 .faq details:first-of-type { border-top: 2px solid var(--ink); }
-.faq summary { cursor: pointer; font: 400 21px/1.25 var(--serif); padding: 16px 0; list-style: none; display: flex; justify-content: space-between; gap: 12px; }
+.faq summary { cursor: pointer; font: 400 22px/1.25 var(--serif); padding: 16px 0; list-style: none; display: flex; justify-content: space-between; gap: 12px; }
 .faq summary::-webkit-details-marker { display: none; }
 .faq summary::after { content: "+"; font: 800 22px/1 var(--sans); color: var(--pink-deep); }
 .faq details[open] summary::after { content: "–"; }
 .faq details p { margin: 0 0 18px; color: var(--soft); }
+
+.end { text-align: center; padding: 56px 0 48px; }
+.end h2 { margin-bottom: 18px; }
+.follow { display: flex; flex-wrap: wrap; justify-content: center; gap: 8px 18px; margin-top: 26px; font-weight: 700; font-size: 15px; }
 
 #cookie-notice { position: fixed; left: 12px; right: 12px; bottom: calc(12px + env(safe-area-inset-bottom)); z-index: 70; display: flex; flex-direction: column; gap: 10px; padding: 14px 16px; background: #fff; color: var(--ink); border: 2px solid var(--ink); box-shadow: 6px 6px 0 var(--pink); font-size: 13.5px; max-width: 460px; }
 .cookie-notice-copy { display: flex; flex-direction: column; gap: 2px; }
@@ -129,15 +158,22 @@ h1 em { color: var(--pink); }
 .cookie-notice-actions a { font-weight: 600; }
 .cookie-notice-actions button { border: 0; border-radius: 99px; background: var(--ink); color: #fff; padding: 9px 18px; font: 800 13px var(--sans); letter-spacing: .04em; text-transform: uppercase; cursor: pointer; }
 :focus-visible { outline: 3px solid var(--red); outline-offset: 3px; }
-footer { border-top: 4px solid var(--ink); margin-top: 24px; padding: 22px 0 calc(40px + env(safe-area-inset-bottom)); font-size: 13.5px; color: var(--soft); }
+footer { border-top: 4px solid var(--ink); padding: 22px 0 calc(40px + env(safe-area-inset-bottom)); font-size: 13.5px; color: var(--soft); }
 footer p { margin: 0 0 10px; }
 footer b { color: var(--ink); }
 footer nav { display: flex; gap: 16px; flex-wrap: wrap; margin-top: 12px; }
 
 @media (min-width: 760px) {
-  .cover { grid-template-columns: 1fr 1fr; gap: 44px; align-items: start; }
-  .story { grid-template-columns: 340px 1fr; gap: 36px; }
-  .duo { grid-template-columns: 1fr 1fr; gap: 28px; }
+  section { padding: 80px 0; }
+  .hero { padding: 56px 0 80px; }
+  .hero .wrap { grid-template-columns: 1.1fr .9fr; gap: 56px; align-items: center; }
+  .checks { grid-template-columns: 1fr 1fr; }
+  .steps { grid-template-columns: repeat(3, 1fr); }
+  .topics { grid-template-columns: 1fr 1fr; column-gap: 40px; }
+  .story { grid-template-columns: 340px 1fr; gap: 40px; }
+  .rules { grid-template-columns: 1fr 1fr; }
+  .duo { grid-template-columns: 1fr 1fr; gap: 32px; }
+  .offer .wrap { display: grid; grid-template-columns: 1fr 1fr; gap: 48px; align-items: start; }
   #cookie-notice { left: auto; right: 20px; bottom: 20px; }
 }
 @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
@@ -145,111 +181,197 @@ footer nav { display: flex; gap: 16px; flex-wrap: wrap; margin-top: 12px; }
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
-<header class="top">
+<header class="bar">
   <div class="wrap">
-    <div class="dateline caps"><span>Issue 1 · December 2026</span><a href="#signup">Free by email</a></div>
-    <p class="nameplate" aria-label="Cara and Lila">Cara <i>&amp;</i> Lila</p>
-    <p class="tagline caps">Money gossip · Every number checked · Not financial advice</p>
+    <a class="logo" href="/" aria-label="Cara and Lila, home">Cara <i>&amp;</i> Lila</a>
+    <a class="btn small" href="#check">Free money check</a>
   </div>
 </header>
 
 <main id="main">
-  <div class="wrap">
-    <section class="cover" aria-labelledby="cover-title">
+  <!-- 1. The promise -->
+  <section class="hero" aria-labelledby="hero-title">
+    <div class="wrap">
+      <div>
+        <p class="caps kicker">Money, explained like gossip</p>
+        <h1 id="hero-title">You’re not bad with money. Nobody <em>explained</em> it.</h1>
+        <p class="lede">Cara and Lila tell you how money actually works, the way your best friend tells you gossip. The scandals, the tricks companies use on you, and the basics school skipped. No lecture. No shame.</p>
+        <div class="actions">
+          <a class="btn" href="#check">Get the free 10-minute money check</a>
+          <a class="link2" href="#how">How it works ↓</a>
+        </div>
+        <span class="note">Free. One email a week after that. Unsubscribe any time.</span>
+      </div>
       <figure class="shot">
         <img src="/assets/site/home-duo.webp" width="720" height="900" alt="Cara and Lila, two AI-generated characters, leaning in to share a secret over tea" fetchpriority="high">
         <span class="bubble" aria-hidden="true">“Wait. You haven’t heard this one?”</span>
-        <figcaption>Cara (left) and Lila are AI-generated characters. The stories are real.</figcaption>
+        <figcaption>Cara and Lila are AI-generated characters. The stories and numbers are real.</figcaption>
       </figure>
-      <div>
-        <h1 id="cover-title">Money gossip, with <em>receipts</em>.</h1>
-        <p class="lede">Two flatmates in Manchester telling the money stories everyone half-heard about: who lost, who knew, and what it means for your own bank account.</p>
-        <ul class="lines">
-          <li><a href="#ueno"><span class="caps">Paraguay</span><b>3 million people woke up and their bank was gone</b></a></li>
-          <li><a href="#ftx"><span class="caps">Crypto</span><b>They got 119% back and still lost</b></a></li>
-          <li><a href="#signup"><span class="caps">Free inside</span><b>The 10-minute money check</b></a></li>
-        </ul>
-        <a class="cta" href="#signup">Get the free checklist</a>
-        <span class="note">Then one money story a week. Unsubscribe any time.</span>
-      </div>
-    </section>
-
-    <section class="issue" aria-label="In this issue">
-      <p class="caps">In this issue</p>
-
-      <article class="story" id="ueno" aria-labelledby="ueno-title">
-        <img src="/assets/site/stories/ueno.webp" width="640" height="800" alt="Lila, an AI-generated character, with her hand over her mouth, under a caption reading Paraguay, Nov 2026" loading="lazy">
-        <div>
-          <p class="caps">Paraguay · November 2026</p>
-          <h2 id="ueno-title">3 million people woke up and their bank was gone</h2>
-          <p>Overnight on 3 November, Ueno Bank’s app and payments went offline. About 6 in 10 adults in Paraguay banked there. It had started as a digital lender in 2021.</p>
-          <p>Its real capital was less than half the legal minimum. It had lent about $146 million to companies linked to its own owners. And about $850 million of public money, pension money included, was sitting inside it.</p>
-          <p>A month on, about 1.8 million people had been paid out through the deposit guarantee. The bigger savers were still waiting.</p>
-          <div class="for-you"><b>The bit for you</b>Bank deposits are usually guaranteed up to a limit, per person, per bank: $250,000 in the US, £120,000 in the UK, €100,000 in the EU. Some money apps aren’t banks at all, so check which yours is.</div>
-          <p class="src">Sources: Fortune, ABC News, ABC Color, FDIC, Bank of England. Checked 10 December 2026. The story is still moving.</p>
-        </div>
-      </article>
-
-      <article class="story" id="ftx" aria-labelledby="ftx-title">
-        <img src="/assets/site/stories/ftx.webp" width="640" height="800" alt="Cara and Lila, two AI-generated characters, reading a very long receipt, with a sign reading about 119% paid back" loading="lazy">
-        <div>
-          <p class="caps">Crypto · 2022 to now</p>
-          <h2 id="ftx-title">They got 119% back and still lost</h2>
-          <p>In November 2022 FTX, one of the biggest crypto exchanges, filed for bankruptcy nine days after a news site reported on the leaked balance sheet of its founder’s trading firm. A judge found customers lost $8 billion. The founder was convicted on 7 counts and sentenced to 25 years.</p>
-          <p>The payout plan gives about 98% of creditors around 119% of what they had. The catch is when it was measured: at November 2022 prices, when 1 bitcoin was about $16,000. So each bitcoin came back as roughly $19,000, whatever bitcoin is worth now.</p>
-          <div class="for-you"><b>The bit for you</b>“Paid back in full” can mean paid back at old prices. When you hear a refund number, ask what it’s measured in, and from when.</div>
-          <p class="src">Sources: CBS News, Fortune, TechCrunch, CoinDesk. Checked 10 December 2026.</p>
-        </div>
-      </article>
-    </section>
-  </div>
-
-  <section class="signup" id="signup" aria-labelledby="signup-title">
-    <div class="wrap narrow">
-      <p class="caps" style="color:var(--pink);margin:0 0 14px">Free by email</p>
-      <h2 id="signup-title" class="skip">Get the 10-minute money check and one money story a week</h2>
-      <div class="card"><div class="sender-form-field" data-sender-form-id="229e626e1b46f1728RI"></div></div>
-      <p class="fine">Free. Unsubscribe any time. See our <a href="/privacy">privacy notice</a>.</p>
     </div>
   </section>
 
-  <div class="wrap">
-    <section class="cast" aria-labelledby="cast-title">
-      <h2 id="cast-title">Who’s talking</h2>
+  <!-- 2. Recognition, and taking the blame off -->
+  <section class="sound" aria-labelledby="sound-title">
+    <div class="wrap">
+      <p class="caps kicker" style="color:var(--pink)">Be honest</p>
+      <h2 id="sound-title">Does any of this sound like you?</h2>
+      <ul class="checks">
+        <li>You haven’t opened your banking app in a week, on purpose.</li>
+        <li>Friends talk about investing and you nod like you know.</li>
+        <li>Something you don’t recognise leaves your account every month.</li>
+        <li>You’d sort your money out if you knew where to start.</li>
+      </ul>
+      <p class="big">You’re in good company. Only about <b>1 in 3 adults</b> worldwide understand basic money ideas like interest and inflation.</p>
+      <p>It isn’t a you problem. Most of us were never taught, and plenty of companies make money from that.</p>
+      <p class="src">Source: S&amp;P Global FinLit Survey, 150,000 adults in over 140 countries.</p>
+    </div>
+  </section>
+
+  <!-- 3. Why other money content didn't work, and what's different -->
+  <section aria-labelledby="gap-title">
+    <div class="wrap narrow">
+      <p class="caps kicker">Why it never stuck</p>
+      <h2 id="gap-title">Money content makes you feel <em>worse</em>.</h2>
+      <p>A man in a suit tells you to stop buying coffee. You feel judged, you scroll past, and money stays scary. Avoiding it is normal: studies find people check their investments less when the news is bad. It just makes everything harder later.</p>
+      <p>So Cara and Lila do it differently.</p>
+      <div class="nots">
+        <div class="not"><b><s>A lecture</s> Gossip</b><span>A story you actually want to finish, with a lesson hiding inside it.</span></div>
+        <div class="not"><b><s>Advice</s> How it works</b><span>We explain how money works and show the risks. You decide what to do.</span></div>
+        <div class="not"><b><s>A guru</s> Two skint friends</b><span>They’re learning this too, and they’re on your side.</span></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 4. The method -->
+  <section class="how" id="how" aria-labelledby="how-title">
+    <div class="wrap">
+      <p class="caps kicker">How it works</p>
+      <h2 id="how-title">Come for the story. <em>Leave knowing</em> how it works.</h2>
+      <div class="steps">
+        <div class="step"><h3>The story</h3><p>A bank that vanished overnight. A refund that wasn’t. Someone else’s money, so it’s easy to watch.</p></div>
+        <div class="step"><h3>The bit for you</h3><p>Every story ends on what it means for your own money, in plain words.</p></div>
+        <div class="step"><h3>One small step</h3><p>A two-minute check you can do today. Small enough that you’ll actually do it.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 5. What you'll learn -->
+  <section aria-labelledby="learn-title">
+    <div class="wrap">
+      <p class="caps kicker">What you’ll learn</p>
+      <h2 id="learn-title">Everything you were meant to <em>just know</em>.</h2>
+      <div class="topics">
+        <div class="topic"><b>The scandals</b><span>Collapses, bubbles and billionaires, and how to spot the warning signs.</span></div>
+        <div class="topic"><b>The tricks</b><span>Free trials, drip pricing, subscriptions and fees designed to catch you.</span></div>
+        <div class="topic"><b>The basics</b><span>Interest, inflation, credit scores and emergency funds, without the homework.</span></div>
+        <div class="topic"><b>Saving and investing</b><span>How it works, what it costs, and the risks, shown as plainly as the upside.</span></div>
+        <div class="topic"><b>The feeling</b><span>Money anxiety, comparing yourself to others, and how to stop avoiding your bank app.</span></div>
+        <div class="topic"><b>Wherever you live</b><span>Stories from around the world. When a rule depends on your country, we say which.</span></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 6. Proof: a real example -->
+  <section class="rule" aria-labelledby="ex-title">
+    <div class="wrap">
+      <p class="caps kicker" style="margin-top:8px">See one</p>
+      <h2 id="ex-title" class="skip">An example story</h2>
+      <article class="story">
+        <img src="/assets/site/stories/ueno.webp" width="640" height="800" alt="Lila, an AI-generated character, with her hand over her mouth, under a caption reading Paraguay, Nov 2026" loading="lazy">
+        <div>
+          <p class="caps tag">The story · Paraguay, November 2026</p>
+          <h3>3 million people woke up and their bank was gone</h3>
+          <p>Overnight on 3 November, Ueno Bank’s app and payments went offline. About 6 in 10 adults in Paraguay banked there. It had lent about $146 million to companies linked to its own owners, and about $850 million of public money, pension money included, was sitting inside it.</p>
+          <p>A month on, about 1.8 million people had been paid out through the deposit guarantee. The bigger savers were still waiting.</p>
+          <div class="foryou"><b>The bit for you</b>Bank deposits are usually guaranteed up to a limit, per person, per bank: $250,000 in the US, £120,000 in the UK, €100,000 in the EU. Some money apps aren’t banks at all.</div>
+          <div class="foryou" style="background:#fff;border-left-color:var(--ink)"><b>Your small step</b>Check whether the place your savings sit is a bank, and how much of it is covered.</div>
+          <p class="src">Sources: Fortune, ABC News, ABC Color, FDIC, Bank of England. Checked 10 December 2026.</p>
+        </div>
+      </article>
+    </div>
+  </section>
+
+  <!-- 7. Trust -->
+  <section aria-labelledby="rules-title" style="padding-top:8px">
+    <div class="wrap">
+      <p class="caps kicker">Our rules</p>
+      <h2 id="rules-title">Why you can <em>trust</em> two cartoons.</h2>
+      <p style="max-width:52ch">They’re cartoons. The numbers aren’t. Here’s what we promise on every video, post and email.</p>
+      <ul class="rules">
+        <li><b>Every number has a receipt</b><span>Checked against its sources on the day the video is made, and listed.</span></li>
+        <li><b>We never tell you what to buy</b><span>No stock tips, no coins, no “get rich”. We explain; you decide.</span></li>
+        <li><b>The catch comes with it</b><span>Risks and downsides shown as plainly as the upside.</span></li>
+        <li><b>Labels, always</b><span>AI-generated characters, labelled everywhere. Ads labelled “Ad”.</span></li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- 8. The people -->
+  <section class="rule" aria-labelledby="cast-title">
+    <div class="wrap">
+      <p class="caps kicker" style="margin-top:8px">Who’s talking</p>
+      <h2 id="cast-title">Two flatmates in Manchester, <em>both skint</em>.</h2>
       <div class="duo">
         <article class="who">
           <img src="/assets/site/home-lila.webp" width="480" height="480" alt="Lila, an AI-generated character with honey-blonde hair, whispering" loading="lazy">
-          <div><h3>Lila <span>21</span></h3><p>Hears it first, tells it loudest. Gets quieter, then much louder, as the story gets worse.</p><q>And nobody tells you. Obviously.</q></div>
+          <div><h3>Lila <span>21</span></h3><p>Has the story. Leans in, drops her voice, and gets louder as it gets worse. Still checks her balance with one eye shut.</p><q>And nobody tells you. Obviously.</q></div>
         </article>
         <article class="who">
           <img src="/assets/site/home-cara.webp" width="480" height="480" alt="Cara, an AI-generated character with brown curls, smirking" loading="lazy">
-          <div><h3>Cara <span>22</span></h3><p>Brings the dates and the numbers. Gets excited about nothing except a refund.</p><q>Don’t be dramatic.</q></div>
+          <div><h3>Cara <span>22</span></h3><p>Has the receipts. Brings the date, the number and the catch. Gets excited about nothing except a refund.</p><q>Don’t be dramatic.</q></div>
         </article>
       </div>
-    </section>
+    </div>
+  </section>
 
-    <section class="follow" aria-labelledby="follow-title">
-      <h2 id="follow-title" class="caps" style="font-family:var(--sans);margin-bottom:8px">The videos</h2>
-      <p>About a minute each, most days. Every one stands on its own.</p>
-      <nav aria-label="Cara and Lila on social media">
+  <!-- 9. The offer -->
+  <section class="offer" id="check" aria-labelledby="check-title">
+    <div class="wrap">
+      <div>
+        <p class="caps kicker" style="color:var(--pink)">Start here · free</p>
+        <h2 id="check-title">The 10-minute <em>money check</em>.</h2>
+        <p style="color:#d6d6d6">Three checks that catch the things most people never look at. Then one money story a week, by email.</p>
+        <ul class="gets">
+          <li><b>Are your savings covered?</b> Find out if your money would come back if your bank went bust.</li>
+          <li><b>What’s quietly leaving?</b> Spot the small subscriptions you forgot you pay for.</li>
+          <li><b>Which “free” trials are about to charge you?</b> Catch them before they do.</li>
+        </ul>
+      </div>
+      <div>
+        <div class="card"><div class="sender-form-field" data-skin-compact data-sender-form-id="229e626e1b46f1728RI"></div></div>
+        <p class="fine">Free. Unsubscribe in one click. See our <a href="/privacy">privacy notice</a>.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- 10. Objections -->
+  <section class="faq" aria-labelledby="faq-title">
+    <div class="wrap narrow">
+      <p class="caps kicker">Fair questions</p>
+      <h2 id="faq-title">Before you sign up</h2>
+      <details><summary>Are Cara and Lila real?</summary><p>No. They’re AI-generated characters, and we label them that way on every video and platform. The stories and the numbers are real, and each one is checked against its sources on the day the video is made.</p></details>
+      <details><summary>Is this financial advice?</summary><p>No. It’s general information to help you understand how money works. We never tell you what to buy, sell or invest in, and we show the risks as plainly as the upside. If you need advice for your situation, speak to a regulated adviser.</p></details>
+      <details><summary>I already know about money. Is this for me?</summary><p>Maybe not the basics, but the stories usually have a detail even money people missed, like the payout that was 119% and still a loss. And you’ll know exactly what to send the friend who needs it.</p></details>
+      <details><summary>Does it work outside the UK?</summary><p>Yes. The stories come from everywhere, and the ideas work anywhere. When a rule depends on your country, like how much of your savings is protected, we say which country we mean.</p></details>
+      <details><summary>Will you spam me?</summary><p>No. You get the money check straight away, then one email a week. Unsubscribe in one click whenever you like.</p></details>
+      <details><summary>How do you make money?</summary><p>From the platforms’ creator programmes, sometimes from affiliate links, and later from our own money templates. Any link we earn from is labelled “Ad”, and it never costs you more.</p></details>
+    </div>
+  </section>
+
+  <!-- 11. The ask, again -->
+  <section class="end rule" aria-labelledby="end-title">
+    <div class="wrap narrow">
+      <h2 id="end-title">Ten minutes now beats <em>another year</em> of not looking.</h2>
+      <a class="btn" href="#check">Get the free money check</a>
+      <nav class="follow" aria-label="Cara and Lila on social media">
         <a href="https://www.tiktok.com/@caraandlila" target="_blank" rel="noopener">TikTok</a>
         <a href="https://www.instagram.com/caraandlila/" target="_blank" rel="noopener">Instagram</a>
         <a href="https://www.youtube.com/@caraandlila" target="_blank" rel="noopener">YouTube</a>
         <a href="https://www.facebook.com/caraanddlila/" target="_blank" rel="noopener">Facebook</a>
         <a href="https://x.com/CaraandLila" target="_blank" rel="noopener">X</a>
       </nav>
-    </section>
-  </div>
-
-  <div class="wrap narrow">
-    <section class="faq" aria-labelledby="faq-title">
-      <h2 id="faq-title">Questions</h2>
-      <details><summary>Are Cara and Lila real?</summary><p>No. They’re AI-generated characters, and we label them that way on every video and platform. The stories and the numbers are real, and each one is checked against its sources on the day the video is made.</p></details>
-      <details><summary>Is this financial advice?</summary><p>No. It’s general information to help you understand how money works. We never tell you what to buy, sell or invest in, and we show the risks as plainly as the upside. If you need advice for your situation, speak to a regulated adviser.</p></details>
-      <details><summary>What do I get if I sign up?</summary><p>The 10-minute money check straight away, then one money story a week. Unsubscribe any time.</p></details>
-      <details><summary>Do you make money from this?</summary><p>From the platforms’ creator programmes, and sometimes from affiliate links. Any link we earn from is labelled “Ad”, and it never costs you more.</p></details>
-    </section>
-  </div>
+    </div>
+  </section>
 </main>
 
 <footer>
@@ -269,6 +391,6 @@ footer nav { display: flex; gap: 16px; flex-wrap: wrap; margin-top: 12px; }
 <script src="/config.js"></script>
 <script src="/site.js"></script>
 <script src="/cookie-consent.js"></script>
-<script src="/sender-form.js?v=3" async></script>
+<script src="/sender-form.js?v=6" async></script>
 </body>
 </html>

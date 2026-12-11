@@ -22,7 +22,7 @@
  */
 (function (d) {
   if (!d.querySelector(".sender-form-field")) return;
-  var css =
+  var css = (d.querySelector(".sender-form-field[data-skin-compact]") ? "h2.theme-h2,.theme-body_text{display:none!important}" : "") +
     "main.sender-main{background:transparent!important;padding:0!important;max-width:none!important;border:0!important;box-shadow:none!important}" +
     "h2.theme-h2{font-family:'DM Serif Display',Georgia,serif!important;font-weight:400!important;color:#0b0b0b!important;font-size:clamp(28px,7vw,36px)!important;line-height:1.04!important;letter-spacing:-.01em!important}" +
     ".theme-body_text,.theme-body_text p{color:#4a4a4a!important;font-size:16px!important;line-height:1.55!important}" +
