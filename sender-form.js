@@ -24,15 +24,15 @@
   if (!d.querySelector(".sender-form-field")) return;
   var css = (d.querySelector(".sender-form-field[data-skin-compact]") ? "h2.theme-h2,.theme-body_text{display:none!important}" : "") +
     "main.sender-main{background:transparent!important;padding:0!important;max-width:none!important;border:0!important;box-shadow:none!important}" +
-    "h2.theme-h2{font-family:Inter,system-ui,sans-serif!important;font-weight:800!important;color:#1d1a17!important;font-size:clamp(28px,7vw,36px)!important;line-height:1!important;letter-spacing:-.04em!important}" +
+    "h2.theme-h2{font-family:Inter,system-ui,sans-serif!important;font-weight:800!important;color:#15302a!important;font-size:clamp(28px,7vw,36px)!important;line-height:1!important;letter-spacing:-.04em!important}" +
     ".theme-body_text,.theme-body_text p{color:#4a4a4a!important;font-size:16px!important;line-height:1.55!important}" +
-    ".fb-field__label,.fb-choice{color:#1d1a17!important;font-weight:600!important;font-family:Inter,system-ui,sans-serif!important}" +
-    ".fb-field__required,.fb-choice a{color:#e2401c!important}" +
-    "input.fb-field__control{border:1.5px solid #d9ccba!important;border-radius:14px!important;min-height:52px!important;font-size:16px!important;background:#fffaf3!important}" +
-    "input.fb-field__control:focus{outline:3px solid #ff5a36!important;outline-offset:1px!important;border-color:#ff5a36!important}" +
-    "a.sender-block-button{background:#ff5a36!important;border:0!important;border-radius:99px!important;min-height:56px!important;box-shadow:none!important}" +
+    ".fb-field__label,.fb-choice{color:#15302a!important;font-weight:600!important;font-family:Inter,system-ui,sans-serif!important}" +
+    ".fb-field__required,.fb-choice a{color:#15523b!important}" +
+    "input.fb-field__control{border:1.5px solid #d8cfbd!important;border-radius:14px!important;min-height:52px!important;font-size:16px!important;background:#fffdf8!important}" +
+    "input.fb-field__control:focus{outline:3px solid #1f6b4f!important;outline-offset:1px!important;border-color:#1f6b4f!important}" +
+    "a.sender-block-button{background:#1f6b4f!important;border:0!important;border-radius:99px!important;min-height:56px!important;box-shadow:none!important}" +
     "a.sender-block-button,a.sender-block-button p,a.sender-block-button span{color:#fff!important;font-family:Inter,system-ui,sans-serif!important;font-weight:700!important;text-transform:none!important;letter-spacing:0!important;font-size:17px!important;white-space:nowrap!important}" +
-    "a.sender-block-button:hover{background:#e2401c!important}";
+    "a.sender-block-button:hover{background:#15523b!important}";
   var tries = 0;
   (function skin() {
     var host = d.querySelector(".sender-form-v2");
