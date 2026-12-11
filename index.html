@@ -192,6 +192,13 @@ footer { border-top:1px solid var(--line); padding:40px 0 56px; font-size:14px; 
 footer p { margin:0 0 10px; }
 footer b { color:var(--ink); }
 footer nav { display:flex; gap:18px; margin-top:16px; }
+#cookie-notice { position:fixed; left:12px; right:12px; bottom:12px; z-index:50; display:grid; gap:12px; padding:16px 18px; border-radius:20px; background:var(--ink); color:var(--cream); font-size:14px; line-height:1.45; box-shadow:0 16px 40px rgba(0,0,0,.25); max-width:460px; }
+.cookie-notice-copy { display:flex; flex-direction:column; gap:2px; }
+.cookie-notice-copy span { color:#cfdad3; }
+.cookie-notice-actions { display:flex; gap:14px; align-items:center; justify-content:flex-end; }
+.cookie-notice-actions a { font-weight:600; }
+.cookie-notice-actions button { border:0; border-radius:99px; background:var(--butter); color:var(--ink); padding:9px 18px; font:700 14px var(--sans); cursor:pointer; }
+@media (min-width:700px) { #cookie-notice { left:auto; right:20px; bottom:20px; } }
 </style>
 </head>
 <body>
