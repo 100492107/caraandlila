@@ -26,6 +26,16 @@
       "source": "/watch",
       "destination": "/",
       "permanent": false
+    },
+    {
+      "source": "/reset",
+      "destination": "/#check",
+      "permanent": false
+    },
+    {
+      "source": "/start",
+      "destination": "/#check",
+      "permanent": false
     }
   ]
 }

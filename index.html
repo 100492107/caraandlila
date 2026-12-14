@@ -5,13 +5,13 @@
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <meta name="theme-color" content="#fbf6ee">
 <title>Cara &amp; Lila | You’re not bad with money. Nobody explained it.</title>
-<meta name="description" content="We’re Cara and Lila. We explain how money actually works the way your best friend tells you gossip: the tricks, the drama and the basics school skipped. No lecture, no shame. Free 10-minute money check. AI-generated characters. Not financial advice.">
+<meta name="description" content="We’re Cara and Lila. We explain how money actually works the way your best friend tells you gossip: the tricks, the drama and the basics school skipped. No lecture, no shame. Free 10-minute money reset. AI-generated characters. Not financial advice.">
 <link rel="canonical" href="https://caraandlila.com/">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Cara &amp; Lila">
 <meta property="og:url" content="https://caraandlila.com/">
 <meta property="og:title" content="You’re not bad with money. Nobody explained it.">
-<meta property="og:description" content="Money, explained like gossip. The scandals, the tricks, the basics school skipped. Free 10-minute money check.">
+<meta property="og:description" content="Money, explained like gossip. The scandals, the tricks, the basics school skipped. Free 10-minute money reset.">
 <meta property="og:image" content="https://caraandlila.com/assets/site/og-money.jpg">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
@@ -172,6 +172,12 @@ section { padding:72px 0; }
 .offer .fine { color:#a3b5ac; } .offer .fine a { color:#e6eee9; }
 @media (min-width:900px) { .offer .grid { grid-template-columns:1fr 1fr; align-items:center; gap:56px; } }
 
+/* next: the product ladder */
+.next { text-align:center; }
+.next h2 em { font-style:normal; color:var(--green); }
+.next .lede { margin:16px auto 0; max-width:40ch; }
+.next .btn { margin-top:26px; }
+
 /* faq */
 details { border-bottom:1px solid var(--line); padding:20px 0; }
 details:first-of-type { border-top:2px solid var(--ink); margin-top:28px; }
@@ -209,7 +215,7 @@ footer nav { display:flex; gap:18px; margin-top:16px; }
 <header class="nav" id="nav">
   <div class="wrap">
     <a class="logo" href="/">cara<span>&amp;</span>lila</a>
-    <a class="pill" href="#check">Free money check</a>
+    <a class="pill" href="#check">Free money reset</a>
   </div>
 </header>
 
@@ -221,13 +227,13 @@ footer nav { display:flex; gap:18px; margin-top:16px; }
       <div>
         <h1 id="hero-title">You’re not bad with money. Nobody <em>explained</em> it.</h1>
         <p class="lede">Hi, we’re Cara and Lila. Nobody taught us money either, so we worked it out, and now we tell you. Like gossip. No lecture, no shame.</p>
-        <a class="btn" href="#check">Get our free money check</a>
+        <a class="btn" href="#check">Get the free money reset</a>
         <p class="fine">Free. Takes 10 minutes. Then one email a week from us.</p>
       </div>
       <div>
         <div class="photo">
           <img src="/assets/site/home-duo.webp" width="720" height="900" alt="Cara and Lila, two cartoon friends, leaning in to share a secret over mugs of tea">
-          <a class="sticker" href="#check">free<br>10-min<br>check</a>
+          <a class="sticker" href="#check">free<br>10-min<br>reset</a>
         </div>
         <p class="ai-note">We’re AI-generated characters. Everything we tell you is real and checked.</p>
       </div>
@@ -261,8 +267,8 @@ footer nav { display:flex; gap:18px; margin-top:16px; }
           <p class="msg c step">We tell you the story, what it means for your money, and one small thing to check. That’s it.</p>
           <p class="msg you step">and what do I get</p>
           <p class="who step">Lila</p>
-          <p class="msg l step">Our free 10-minute money check, then one story a week from us. Unsubscribe whenever 💌</p>
-          <a class="btn step" href="#check">Send me the money check →</a>
+          <p class="msg l step">Our free 10-minute money reset, then one story a week from us. Unsubscribe whenever 💌</p>
+          <a class="btn step" href="#check">Send me the money reset →</a>
           <div class="typing" aria-hidden="true"><i></i><i></i><i></i></div>
         </div>
       </div>
@@ -329,6 +335,9 @@ footer nav { display:flex; gap:18px; margin-top:16px; }
         <span class="chip">Interest and inflation</span>
         <span class="chip">Money scandals and collapses</span>
         <span class="chip">Is my money safe?</span>
+        <span class="chip">How to earn more</span>
+        <span class="chip">Jobs that pay without a degree</span>
+        <span class="chip">Saving on a tight budget</span>
       </div>
     </div>
   </section>
@@ -364,18 +373,31 @@ footer nav { display:flex; gap:18px; margin-top:16px; }
     <div class="wrap grid">
       <div>
         <p class="kicker" style="color:var(--butter)">Start here · free</p>
-        <h2 id="check-title">Our 10-minute <em>money check</em>.</h2>
-        <p class="lede">Three checks that catch the things most people never look at. Then one money story a week from us, by email.</p>
+        <h2 id="check-title">The 10-minute <em>money reset</em>.</h2>
+        <p class="lede">A free checklist: ten one-minute jobs that catch the things most people never look at. Then one money story a week from us, by email.</p>
         <ul class="gets">
           <li><b>Are your savings covered?</b> Find out if your money would come back if your bank went bust.</li>
           <li><b>What’s quietly leaving?</b> Spot the small subscriptions you forgot you pay for.</li>
           <li><b>Which “free” trials are about to charge you?</b> Catch them before they do.</li>
+          <li><b>Plus seven more,</b> like turning on the right alerts and putting a little savings on autopilot.</li>
         </ul>
       </div>
       <div>
         <div class="card"><div class="sender-form-field" data-skin-compact data-sender-form-id="229e626e1b46f1728RI"></div></div>
         <p class="fine">Free. Unsubscribe in one click. See our <a href="/privacy">privacy notice</a>.</p>
       </div>
+    </div>
+  </section>
+
+
+  <!-- 9b. What's next (the product ladder) -->
+  <section class="next" aria-labelledby="next-title">
+    <div class="wrap narrow">
+      <p class="kicker">Coming next</p>
+      <h2 id="next-title">The Money Reset <em>template</em>.</h2>
+      <p class="lede">The checklist shows you where your money goes. The template does the maths for you: one sitting a month, in Google Sheets or Notion. We’re building it now.</p>
+      <p class="lede">Get the free reset above and you’ll hear about it first, before anyone else.</p>
+      <a class="btn" href="#check">Get the free money reset first</a>
     </div>
   </section>
 
@@ -388,19 +410,19 @@ footer nav { display:flex; gap:18px; margin-top:16px; }
       <details><summary>Is this financial advice?</summary><p>No. It’s general information to help you understand how money works. We never tell you what to buy, sell or invest in, and we show the risks as plainly as the upside. If you need advice for your own situation, speak to a regulated adviser.</p></details>
       <details><summary>I already know about money. Is this for me?</summary><p>Maybe not the basics. But we usually find the detail even money people missed, and you’ll know exactly what to send the friend who needs it.</p></details>
       <details><summary>Does it work outside the UK?</summary><p>Yes. The stories come from everywhere, and the ideas work anywhere. When a rule depends on your country, like how much of your savings is protected, we say which country we mean.</p></details>
-      <details><summary>Will you spam me?</summary><p>No. You get the money check straight away, then one email a week from us. Unsubscribe in one click whenever you like.</p></details>
+      <details><summary>Will you spam me?</summary><p>No. You get the money reset straight away, then one email a week from us. Unsubscribe in one click whenever you like.</p></details>
     </div>
   </section>
 
   <!-- 11. The ask, again -->
-  <section class="end" aria-label="Get the money check">
+  <section class="end" aria-label="Get the money reset">
     <div class="wrap">
       <div class="thread">
         <p class="who">Lila</p>
         <p class="msg l big">Ten minutes now beats another year of not looking 👀</p>
         <p class="who">Cara</p>
         <p class="msg c">We’ll be in your inbox. Bring tea.</p>
-        <a class="btn" href="#check">Get our free money check</a>
+        <a class="btn" href="#check">Get the free money reset</a>
       </div>
       <nav class="follow" aria-label="Find us on social media">
         <a href="https://www.tiktok.com/@caraandlila" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" width="18" height="18" fill="currentColor" aria-hidden="true"><path d="M12.525.02c1.31-.02 2.61-.01 3.91-.02.08 1.53.63 3.09 1.75 4.17 1.12 1.11 2.7 1.62 4.24 1.79v4.03c-1.44-.05-2.89-.35-4.2-.97-.57-.26-1.1-.59-1.62-.93-.01 2.92.01 5.84-.02 8.75-.08 1.4-.54 2.79-1.35 3.94-1.31 1.92-3.58 3.17-5.91 3.21-1.43.08-2.86-.31-4.08-1.03-2.02-1.19-3.44-3.37-3.65-5.71-.02-.5-.03-1-.01-1.49.18-1.9 1.12-3.72 2.58-4.96 1.66-1.44 3.98-2.13 6.15-1.72.02 1.48-.04 2.96-.04 4.44-.99-.32-2.15-.23-3.02.37-.63.41-1.11 1.04-1.36 1.75-.21.51-.15 1.07-.14 1.61.24 1.64 1.82 3.02 3.5 2.87 1.12-.01 2.19-.66 2.77-1.61.19-.33.4-.67.41-1.06.1-1.79.06-3.57.07-5.36.01-4.03-.01-8.05.02-12.07z"/></svg>TikTok</a>
