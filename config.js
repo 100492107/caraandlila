@@ -11,11 +11,20 @@
  *   https://app.kit.com/forms/1234567/subscriptions
  * emailFieldName: Kit's forms call the email field "email_address".
  *   Check it matches name="..." on the email box in Kit's HTML.
+ *
+ * moneyReset: the paid template on /money-reset.
+ *   buyUrl: your Stripe payment link (https://buy.stripe.com/...). Leave it ""
+ *     until Stripe is set up: the page then says "On sale soon" and sells nothing.
+ *   price: what the page shows. Make it match the price in Stripe exactly.
  */
 window.CL_CONFIG = {
   amazonAssociate: true,
   emailFormAction: "https://app.kit.com/forms/10306949/subscriptions",
   emailFieldName: "email_address",
+  moneyReset: {
+    buyUrl: "",
+    price: "£12"
+  },
   social: {
     tiktok: "https://www.tiktok.com/@caraandlila",
     instagram: "https://www.instagram.com/caraandlila/",

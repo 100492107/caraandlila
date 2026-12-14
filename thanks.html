@@ -1,0 +1,96 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#fbf6ee">
+<meta name="robots" content="noindex,nofollow">
+<meta name="referrer" content="no-referrer">
+<title>Your download | Cara &amp; Lila</title>
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="/shop.css?v=14dec">
+</head>
+<body>
+<header class="nav">
+  <div class="wrap">
+    <a class="logo" href="/">cara<span>&amp;</span>lila</a>
+    <a class="pill" href="/money-reset">The Money Reset</a>
+  </div>
+</header>
+
+<main>
+  <section>
+    <div class="wrap narrow">
+      <p class="kicker">The Money Reset template</p>
+      <h1 style="font-size:clamp(40px,7vw,64px)">Thank <em>you</em>.</h1>
+
+      <div class="box" data-state="checking">
+        <h2>Checking your payment…</h2>
+        <p class="lede">This takes a second.</p>
+      </div>
+
+      <div class="box" data-state="ready" hidden>
+        <h2>You’re all set.</h2>
+        <p class="lede">Your spreadsheets are ready. Save the zip somewhere safe: this link works for 30 days.</p>
+        <a class="btn" data-download href="#">Download The Money Reset</a>
+        <ol class="steps">
+          <li>Open the zip and pick the file in the currency you’re paid in (£, $ or €).</li>
+          <li><b>Google Sheets:</b> upload it to Google Drive, open it with Google Sheets, then File &gt; Make a copy. <b>Excel or Numbers:</b> just open it.</li>
+          <li>Start on the “Start here” tab. White cells: you type. Green cells: they do the maths.</li>
+        </ol>
+      </div>
+
+      <div class="box" data-state="problem" hidden>
+        <h2 data-problem-title>We couldn’t find that payment.</h2>
+        <p class="lede" data-problem-text>If you’ve paid, email <a href="mailto:caraandlila@gmail.com">caraandlila@gmail.com</a> with your Stripe receipt and we’ll send your files.</p>
+      </div>
+
+      <p class="fine">Something wrong? Email <a href="mailto:caraandlila@gmail.com">caraandlila@gmail.com</a> with your receipt.</p>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap narrow">
+    <p><b>We’re AI-generated characters.</b> General information, not financial advice.</p>
+    <p>Your files are for your personal use. Please don’t resell or share them.</p>
+    <nav aria-label="Legal"><a href="/terms">Terms</a><a href="/privacy">Privacy</a><a href="/cookies">Cookies</a></nav>
+  </div>
+</footer>
+<script>
+(function () {
+  var params = new URLSearchParams(location.search);
+  var id = params.get("session_id");
+  var messages = {
+    not_paid: ["Your payment hasn’t gone through yet.", "If your bank asked you to confirm it, finish that, then refresh this page. Still stuck? Email caraandlila@gmail.com with your receipt."],
+    expired: ["This download link has expired.", "Links last 30 days. Email caraandlila@gmail.com with your Stripe receipt and we’ll send your files."],
+    not_set_up: ["Downloads are being set up.", "Sorry! Email caraandlila@gmail.com with your Stripe receipt and we’ll send your files today."],
+    stripe_unreachable: ["We couldn’t reach the payment system.", "Please refresh this page in a minute."],
+    stripe_error: ["We couldn’t reach the payment system.", "Please refresh this page in a minute."]
+  };
+  function show(state) {
+    document.querySelectorAll("[data-state]").forEach(function (el) { el.hidden = el.getAttribute("data-state") !== state; });
+  }
+  function problem(reason) {
+    var m = messages[reason];
+    if (m) {
+      document.querySelector("[data-problem-title]").textContent = m[0];
+      document.querySelector("[data-problem-text]").textContent = m[1];
+    }
+    show("problem");
+  }
+  var already = params.get("problem");
+  if (already) return problem(already);
+  if (!id) return problem("missing");
+  fetch("/api/download?check=1&session_id=" + encodeURIComponent(id), { cache: "no-store" })
+    .then(function (r) { return r.json(); })
+    .then(function (j) {
+      if (!j.ok) return problem(j.reason);
+      document.querySelector("[data-download]").href = "/api/download?session_id=" + encodeURIComponent(id);
+      show("ready");
+    })
+    .catch(function () { problem("stripe_unreachable"); });
+})();
+</script>
+</body>
+</html>
