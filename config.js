@@ -22,7 +22,7 @@ window.CL_CONFIG = {
   emailFormAction: "https://app.kit.com/forms/10306949/subscriptions",
   emailFieldName: "email_address",
   moneyReset: {
-    buyUrl: "",
+    buyUrl: "https://buy.stripe.com/6oUdRbcco3l7eeJgv1fUQ00",
     price: "£12"
   },
   social: {
