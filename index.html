@@ -4,15 +4,15 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <meta name="theme-color" content="#fbf6ee">
-<title>Cara &amp; Lila | You’re not bad with money. Nobody explained it.</title>
-<meta name="description" content="We’re Cara and Lila. We explain how money actually works the way your best friend tells you gossip: the tricks, the drama and the basics school skipped. No lecture, no shame. Free 10-minute money reset. AI-generated characters. Not financial advice.">
+<title>Cara &amp; Lila | The true stories behind famous brands, told like gossip</title>
+<meta name="description" content="The true stories behind famous brands, rich families and big frauds, told like gossip. Every fact checked. One story a week, free by email. Cara and Lila are AI-generated characters.">
 <link rel="canonical" href="https://caraandlila.com/">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Cara &amp; Lila">
 <meta property="og:url" content="https://caraandlila.com/">
-<meta property="og:title" content="You’re not bad with money. Nobody explained it.">
-<meta property="og:description" content="Money, explained like gossip. The scandals, the tricks, the basics school skipped. Free 10-minute money reset.">
-<meta property="og:image" content="https://caraandlila.com/assets/site/og-money.jpg">
+<meta property="og:title" content="The stories famous brands don’t advertise.">
+<meta property="og:description" content="Frauds, family feuds and who really made it. True stories, told like gossip. One a week, free.">
+<meta property="og:image" content="https://caraandlila.com/assets/site/og-stories.jpg">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
 <meta property="og:image:alt" content="Cara and Lila, two AI-generated characters, whispering on a sofa">
@@ -24,7 +24,7 @@
 <script type="application/ld+json">
 {"@context":"https://schema.org","@graph":[
 {"@type":"WebSite","@id":"https://caraandlila.com/#website","url":"https://caraandlila.com/","name":"Cara & Lila","inLanguage":"en-GB"},
-{"@type":"Organization","@id":"https://caraandlila.com/#organization","name":"Cara & Lila","url":"https://caraandlila.com/","logo":"https://caraandlila.com/assets/site/duo.jpg","description":"Cara and Lila are AI-generated characters who explain money through gossip-style stories. General information, not financial advice.","sameAs":["https://www.tiktok.com/@caraandlila","https://www.instagram.com/caraandlila/","https://www.youtube.com/@caraandlila","https://x.com/CaraandLila","https://www.facebook.com/caraanddlila/"]}
+{"@type":"Organization","@id":"https://caraandlila.com/#organization","name":"Cara & Lila","url":"https://caraandlila.com/","logo":"https://caraandlila.com/assets/site/duo.jpg","description":"Cara and Lila are AI-generated characters who tell the true stories behind famous brands, rich families and big frauds, like gossip.","sameAs":["https://www.tiktok.com/@caraandlila","https://www.instagram.com/caraandlila/","https://www.youtube.com/@caraandlila","https://x.com/CaraandLila","https://www.facebook.com/caraanddlila/"]}
 ]}
 </script>
 <style>
@@ -106,14 +106,16 @@ section { padding:72px 0; }
 /* dark band */
 .band { background:var(--ink); color:var(--cream); border-radius:40px 40px 0 0; }
 .band .kicker { color:var(--butter); }
-.checks { display:grid; gap:10px; margin:32px 0; padding:0; list-style:none; }
-.checks li { background:var(--night); border-radius:20px; padding:18px 20px 18px 54px; position:relative; font-size:18px; }
-.checks li:before { content:"✓"; position:absolute; left:20px; top:17px; color:var(--butter); font-weight:800; }
-.same { font-size:clamp(24px,4vw,34px); font-weight:800; letter-spacing:-.03em; line-height:1.1; }
-.same em { font-style:normal; color:var(--butter); }
-.src { font-size:13px; color:#a3b5ac; margin-top:12px; }
-.src a { color:#d6e2db; }
-@media (min-width:800px) { .checks { grid-template-columns:1fr 1fr; } }
+.band .lede { color:#cfdad3; margin:16px 0 0; max-width:34em; }
+.stories { display:grid; gap:14px; margin-top:32px; }
+.story { background:var(--night); border-radius:28px; overflow:hidden; display:flex; flex-direction:column; }
+.story img { width:100%; aspect-ratio:16/10; object-fit:cover; }
+.story div { padding:20px 22px 22px; display:flex; flex-direction:column; flex:1; }
+.story small { color:var(--butter); font-weight:700; font-size:13px; }
+.story h3 { font-size:26px; line-height:1.04; margin:8px 0 10px; }
+.story p { margin:0 0 14px; color:#cfdad3; font-size:16px; }
+.story a { margin-top:auto; color:#d6e2db; font-size:14px; }
+@media (min-width:700px) { .stories { grid-template-columns:repeat(6,1fr); } .story { grid-column:span 2; } .story:nth-child(-n+2) { grid-column:span 3; } }
 
 /* not that */
 .notthat { background:var(--ink); color:var(--cream); padding-top:0; }
@@ -162,7 +164,7 @@ section { padding:72px 0; }
 
 /* offer */
 .offer { background:var(--ink); color:var(--cream); border-radius:40px; margin:0 12px; }
-.offer .grid { display:grid; gap:32px; }
+.offer .grid { display:grid; gap:32px; } .offer .grid > * { min-width:0; }
 .offer .lede { color:#cfdad3; margin:16px 0 22px; }
 .gets { list-style:none; padding:0; margin:0; display:grid; gap:12px; }
 .gets li { padding-left:34px; position:relative; color:#e6eee9; }
@@ -171,12 +173,6 @@ section { padding:72px 0; }
 .card { background:#fff; color:var(--ink); border-radius:28px; padding:26px 22px; min-height:280px; }
 .offer .fine { color:#a3b5ac; } .offer .fine a { color:#e6eee9; }
 @media (min-width:900px) { .offer .grid { grid-template-columns:1fr 1fr; align-items:center; gap:56px; } }
-
-/* next: the product ladder */
-.next { text-align:center; }
-.next h2 em { font-style:normal; color:var(--green); }
-.next .lede { margin:16px auto 0; max-width:40ch; }
-.next .btn { margin-top:26px; }
 
 /* faq */
 details { border-bottom:1px solid var(--line); padding:20px 0; }
@@ -215,7 +211,7 @@ footer nav { display:flex; gap:18px; margin-top:16px; }
 <header class="nav" id="nav">
   <div class="wrap">
     <a class="logo" href="/">cara<span>&amp;</span>lila</a>
-    <a class="pill" href="#check">Free money reset</a>
+    <a class="pill" href="#check">Get a story a week</a>
   </div>
 </header>
 
@@ -225,27 +221,26 @@ footer nav { display:flex; gap:18px; margin-top:16px; }
   <section class="hero" aria-labelledby="hero-title">
     <div class="wrap">
       <div>
-        <h1 id="hero-title">You’re not bad with money. Nobody <em>explained</em> it.</h1>
-        <p class="lede">Hi, we’re Cara and Lila. Nobody taught us money either, so we worked it out, and now we tell you. Like gossip. No lecture, no shame.</p>
-        <a class="btn" href="#check">Get the free money reset</a>
-        <p class="fine">Free. Takes 10 minutes. Then one email a week from us.</p>
+        <h1 id="hero-title">The stories famous brands <em>don’t advertise</em>.</h1>
+        <p class="lede">Hi, we’re Cara and Lila. We tell you the true stories behind famous brands, rich families and big frauds. Like gossip, except we checked.</p>
+        <a class="btn" href="#check">Send me a story a week</a>
+        <p class="fine">Free, by email. Your first story arrives as soon as you’ve confirmed your address.</p>
       </div>
       <div>
         <div class="photo">
           <img src="/assets/site/home-duo.webp" width="720" height="900" alt="Cara and Lila, two cartoon friends, leaning in to share a secret over mugs of tea">
-          <a class="sticker" href="#check">free<br>10-min<br>reset</a>
+          <a class="sticker" href="#check">one<br>story<br>a week</a>
         </div>
-        <p class="ai-note">We’re AI-generated characters. Everything we tell you is real and checked.</p>
+        <p class="ai-note">We’re AI-generated characters. The stories are true, and we show you where they come from.</p>
       </div>
     </div>
   </section>
 
-  <!-- 2. Who we are, as a chat -->
+  <!-- 2. How we tell a story, as a chat -->
   <section class="intro" aria-labelledby="intro-title">
     <div class="wrap">
-      <p class="kicker" style="text-align:center">Nice to meet you</p>
       <h2 id="intro-title">We added you to <em>the chat</em>.</h2>
-      <p class="lede">This is what we’re about, in the way we say everything.</p>
+      <p class="lede">This is how we tell you things.</p>
       <div class="chat">
         <div class="chat-top">
           <div class="avas"><img src="/assets/site/home-cara.webp" width="40" height="40" alt=""><img src="/assets/site/home-lila.webp" width="40" height="40" alt=""></div>
@@ -254,68 +249,50 @@ footer nav { display:flex; gap:18px; margin-top:16px; }
         <div class="thread" data-play>
           <p class="when step">Today</p>
           <p class="who step">Lila</p>
-          <p class="msg l step">ok hi 👋 so here’s the thing</p>
-          <p class="msg l big step">Nobody ever sat us down and explained money.</p>
-          <p class="who step">Cara</p>
-          <p class="msg c step">Not school. Not the bank. Definitely not the man on YouTube in the rented Lamborghini.</p>
-          <p class="msg c step">So we learned it the way we learn everything. By gossiping about it 😌</p>
+          <p class="msg l step">ok who invented Monopoly</p>
+          <p class="msg you step">some man in the 1930s?</p>
           <p class="who step">Lila</p>
-          <p class="msg l step">Turns out money is full of drama. Tricks companies use on you. Fees hiding in plain sight. Stuff everyone pretends they already know.</p>
-          <p class="msg you step">ok but is this going to make me feel stupid</p>
+          <p class="msg l big step">That’s what he said too.</p>
           <p class="who step">Cara</p>
-          <p class="msg c step">Never. If nobody explained it, not knowing it isn’t your fault.</p>
-          <p class="msg c step">We tell you the story, what it means for your money, and one small thing to check. That’s it.</p>
-          <p class="msg you step">and what do I get</p>
+          <p class="msg c step">Lizzie Magie patented a game with four railroads, property to buy and a “go to jail” corner in 1904. Thirty years earlier.</p>
+          <p class="msg c step">He played a home-made version at a friend’s house, then sold it as his own idea.</p>
+          <p class="msg you step">so she got rich, right</p>
           <p class="who step">Lila</p>
-          <p class="msg l step">Our free 10-minute money reset, then one story a week from us. Unsubscribe whenever 💌</p>
-          <a class="btn step" href="#check">Send me the money reset →</a>
+          <p class="msg l step">He became a millionaire. She got $500 💀</p>
+          <p class="who step">Cara</p>
+          <p class="msg c step">And no royalties. The patent’s real, you can look it up.</p>
+          <p class="msg you step">I need one of these a week</p>
+          <a class="btn step" href="#check">Send me a story a week</a>
           <div class="typing" aria-hidden="true"><i></i><i></i><i></i></div>
         </div>
       </div>
+      <p class="fine" style="text-align:center">Source: <a href="https://www.bl.uk/stories/blogs/posts/lizzie-magie-and-the-history-of-monopoly" target="_blank" rel="noopener">British Library</a></p>
     </div>
   </section>
 
-  <!-- 3. Recognition -->
+  <!-- 3. The stories -->
   <section class="band" aria-labelledby="band-title">
     <div class="wrap">
-      <p class="kicker">Be honest</p>
-      <h2 id="band-title">Does any of this sound like you?</h2>
-      <ul class="checks">
-        <li>You haven’t opened your banking app in a week. On purpose.</li>
-        <li>Friends talk about investing and you nod like you know.</li>
-        <li>Something you don’t recognise leaves your account every month.</li>
-        <li>You’d sort your money out if you knew where to start.</li>
-      </ul>
-      <p class="same">Same. All of them. And you’re not alone: only about <em>1 in 3 adults</em> worldwide understand the basic money ideas.</p>
-      <p class="src">Source: <a href="https://gflec.org/initiatives/sp-global-finlit-survey/" target="_blank" rel="noopener">S&amp;P Global FinLit Survey</a>, 140+ countries.</p>
-    </div>
-  </section>
-
-  <!-- 4. Why it never stuck -->
-  <section class="notthat" aria-labelledby="not-title">
-    <div class="wrap">
-      <div class="inner">
-        <p class="kicker" style="color:var(--butter)">Why it never stuck</p>
-        <h2 id="not-title">Most money stuff makes you feel <em>worse</em>.</h2>
-        <p class="lede">Someone in a suit tells you to stop buying coffee. You feel judged, you scroll past, and money stays scary. So we do it differently.</p>
-        <div class="vs">
-          <div><s>A lecture</s><b>Gossip</b><p>A story you actually want to finish, with the lesson hiding inside.</p></div>
-          <div><s>Advice</s><b>How it works</b><p>We explain the thing and show the risks. You decide what to do.</p></div>
-          <div><s>A guru</s><b>Two skint friends</b><p>We’re on a tight budget too. We’re not selling you a lifestyle.</p></div>
-        </div>
+      <h2 id="band-title">You know the names. <em>Not this bit.</em></h2>
+      <p class="lede">A few of the stories we tell.</p>
+      <div class="stories">
+        <article class="story"><img src="/assets/site/stories/heiress.webp" width="640" height="400" loading="lazy" alt=""><div><small>Fakes and frauds</small><h3>She told New York she had €60 million.</h3><p>Prosecutors said she didn’t have a cent. She’d asked for a $22 million loan with fake bank papers.</p><a href="https://www.voanews.com/a/fake-german-heiress-sentenced-to-4-12-years-behind-bars-/4911072.html" target="_blank" rel="noopener">Source: AP</a></div></article>
+        <article class="story"><img src="/assets/site/stories/dassler.webp" width="640" height="400" loading="lazy" alt=""><div><small>Family feuds</small><h3>One family fight made Adidas <em>and</em> Puma.</h3><p>Two brothers made shoes together. Then they fell out, split up and set up on opposite sides of the same river.</p><a href="https://fortune.com/2013/03/22/the-hatred-and-bitterness-behind-two-of-the-worlds-most-popular-brands/" target="_blank" rel="noopener">Source: Fortune</a></div></article>
+        <article class="story"><img src="/assets/site/stories/toblerone.webp" width="640" height="400" loading="lazy" alt=""><div><small>Company secrets</small><h3>Toblerone got smaller by adding air.</h3><p>In 2016 the UK bar stayed the same length. The gaps between the triangles grew, and 170g became 150g.</p><a href="https://fortune.com/2016/11/08/mondelez-cuts-the-size-of-toblerone-u-k-panics/" target="_blank" rel="noopener">Source: Fortune</a></div></article>
+        <article class="story"><img src="/assets/site/stories/gamestop.webp" width="640" height="400" loading="lazy" alt=""><div><small>Wild money</small><h3>A struggling game shop went up 2,700%.</h3><p>In about three weeks. Everyone blamed one thing. The official report said something else.</p><a href="https://www.sec.gov/files/staff-report-equity-options-market-struction-conditions-early-2021.pdf" target="_blank" rel="noopener">Source: SEC report</a></div></article>
+        <article class="story"><img src="/assets/site/stories/fyre.webp" width="640" height="400" loading="lazy" alt=""><div><small>Fakes and frauds</small><h3>He got caught over Fyre Festival. Then did it again.</h3><p>While he was waiting for court, he sold tickets to events like the Met Gala. The tickets didn’t exist.</p><a href="https://www.justice.gov/usao-sdny/pr/william-mcfarland-sentenced-6-years-prison-manhattan-federal-court-engaging-multiple" target="_blank" rel="noopener">Source: US Justice Department</a></div></article>
       </div>
     </div>
   </section>
 
-  <!-- 5. How it works -->
+  <!-- 5. How we tell it -->
   <section class="how" id="how" aria-labelledby="how-title">
     <div class="wrap">
-      <p class="kicker">How it works</p>
-      <h2 id="how-title">Come for the story. Leave knowing <em>how it works</em>.</h2>
+      <h2 id="how-title">Scandal first. Then <em>the receipts</em>.</h2>
       <div class="steps">
-        <div><h3>The story</h3><p>The scandal, the trick, the plot twist. It’s someone else’s money, so it’s easy to listen.</p></div>
-        <div><h3>The bit for you</h3><p>What it means for your own money, in plain words.</p></div>
-        <div><h3>One small step</h3><p>Something you can check today in a couple of minutes. Small enough that you’ll actually do it.</p></div>
+        <div><h3>The scandal</h3><p>Lila starts with the worst part. That’s how gossip works.</p></div>
+        <div><h3>The receipt</h3><p>Cara shows you where it comes from: a court, a regulator, the company’s own words or serious reporting.</p></div>
+        <div><h3>The twist</h3><p>The part most people never heard. You’ll be telling someone by lunch.</p></div>
       </div>
     </div>
   </section>
@@ -323,21 +300,13 @@ footer nav { display:flex; gap:18px; margin-top:16px; }
   <!-- 6. What we talk about -->
   <section class="topics" aria-labelledby="topics-title">
     <div class="wrap">
-      <p class="kicker" style="color:var(--ink)">What we talk about</p>
-      <h2 id="topics-title">Everything you were meant to just know.</h2>
-      <p class="lede">The stuff that’s boring when a bank explains it, and fascinating when we do.</p>
+      <h2 id="topics-title">What we gossip about.</h2>
       <div class="chips">
-        <span class="chip">How saving actually grows</span>
-        <span class="chip">What investing really is</span>
-        <span class="chip">How the stock market works</span>
-        <span class="chip">The tricks companies use on you</span>
-        <span class="chip">Fees and subscriptions</span>
-        <span class="chip">Interest and inflation</span>
-        <span class="chip">Money scandals and collapses</span>
-        <span class="chip">Is my money safe?</span>
-        <span class="chip">How to earn more</span>
-        <span class="chip">Jobs that pay without a degree</span>
-        <span class="chip">Saving on a tight budget</span>
+        <span class="chip">Fakes and frauds</span>
+        <span class="chip">Family feuds</span>
+        <span class="chip">Company secrets</span>
+        <span class="chip">Wild money</span>
+        <span class="chip">Who really made it</span>
       </div>
     </div>
   </section>
@@ -345,13 +314,12 @@ footer nav { display:flex; gap:18px; margin-top:16px; }
   <!-- 7. Our promises -->
   <section aria-labelledby="rules-title">
     <div class="wrap">
-      <p class="kicker">Our promises</p>
       <h2 id="rules-title">Why you can trust <em>two cartoons</em>.</h2>
       <ul class="promise">
-        <li><span>🙅‍♀️</span><b>We’ll never tell you what to buy.</b><p>We explain how things work. What you do with it is your call.</p></li>
-        <li><span>⚖️</span><b>The risks get said as loudly as the upside.</b><p>If something can go wrong, you hear about it from us first.</p></li>
-        <li><span>🧾</span><b>Every number has a source.</b><p>We check facts on the day we write about them, and we show you where they came from.</p></li>
-        <li><span>🤖</span><b>We’re AI, and we say so.</b><p>Everywhere, every time. We’re cartoons. The numbers aren’t.</p></li>
+        <li><span>🧾</span><b>Every fact has a source.</b><p>We check it before we tell you, and we show you where it came from.</p></li>
+        <li><span>⚖️</span><b>Nobody’s guilty until a court says so.</b><p>If it’s undecided or being appealed, we say that too.</p></li>
+        <li><span>🖼️</span><b>No made-up pictures of real people.</b><p>You see us, not a fake version of them.</p></li>
+        <li><span>🤖</span><b>We’re AI, and we say so.</b><p>Everywhere, every time. We’re cartoons. The stories aren’t.</p></li>
       </ul>
     </div>
   </section>
@@ -359,11 +327,10 @@ footer nav { display:flex; gap:18px; margin-top:16px; }
   <!-- 8. Meet us -->
   <section style="padding-top:0" aria-labelledby="us-title">
     <div class="wrap">
-      <p class="kicker">Meet us</p>
-      <h2 id="us-title">Two friends. <em>One</em> tight budget.</h2>
+      <h2 id="us-title">One has the scandal. One has <em>the receipts</em>.</h2>
       <div class="us">
-        <div class="person"><img src="/assets/site/home-cara.webp" width="480" height="480" alt="Cara, a cartoon young woman with brown curls and a mustard hoodie"><div><h3>Cara, 22</h3><small>Reads the small print</small><p>“Somebody has to. Does it work? Is it worth it? Then I’m in.”</p></div></div>
-        <div class="person"><img src="/assets/site/home-lila.webp" width="480" height="480" alt="Lila, a cartoon young woman with honey-blonde waves and a blush knit jumper"><div><h3>Lila, 21</h3><small>Notices everything</small><p>“Like the subscription you forgot about. And the fee they hoped you wouldn’t spot.”</p></div></div>
+        <div class="person"><img src="/assets/site/home-cara.webp" width="480" height="480" alt="Cara, a cartoon young woman with brown curls and a mustard hoodie"><div><h3>Cara, 22</h3><small>Has the receipts</small><p>“I read the court papers so you don’t have to. You’re welcome.”</p></div></div>
+        <div class="person"><img src="/assets/site/home-lila.webp" width="480" height="480" alt="Lila, a cartoon young woman with honey-blonde waves and a blush knit jumper"><div><h3>Lila, 21</h3><small>Has the scandal</small><p>“I’m not being dramatic. Two brothers. One river. Two shoe empires.”</p></div></div>
       </div>
     </div>
   </section>
@@ -372,14 +339,12 @@ footer nav { display:flex; gap:18px; margin-top:16px; }
   <section class="offer" id="check" aria-labelledby="check-title">
     <div class="wrap grid">
       <div>
-        <p class="kicker" style="color:var(--butter)">Start here · free</p>
-        <h2 id="check-title">The 10-minute <em>money reset</em>.</h2>
-        <p class="lede">A free checklist: ten one-minute jobs that catch the things most people never look at. Then one money story a week from us, by email.</p>
+        <h2 id="check-title">One true story <em>a week</em>.</h2>
+        <p class="lede">The kind you retell at dinner. Free, in your inbox, and short enough to read before the kettle boils.</p>
         <ul class="gets">
-          <li><b>Are your savings covered?</b> Find out if your money would come back if your bank went bust.</li>
-          <li><b>What’s quietly leaving?</b> Spot the small subscriptions you forgot you pay for.</li>
-          <li><b>Which “free” trials are about to charge you?</b> Catch them before they do.</li>
-          <li><b>Plus seven more,</b> like turning on the right alerts and putting a little savings on autopilot.</li>
+          <li><b>Straight away:</b> who really made Monopoly.</li>
+          <li><b>Two days later:</b> the family fight behind Adidas and Puma.</li>
+          <li><b>Then:</b> one new story every week.</li>
         </ul>
       </div>
       <div>
@@ -389,39 +354,27 @@ footer nav { display:flex; gap:18px; margin-top:16px; }
     </div>
   </section>
 
-
-  <!-- 9b. What's next (the product ladder) -->
-  <section class="next" aria-labelledby="next-title">
-    <div class="wrap narrow">
-      <p class="kicker">When you’re ready for more</p>
-      <h2 id="next-title">The Money Reset <em>template</em>.</h2>
-      <p class="lede">The checklist shows you where your money goes. The template does the maths for you: budget, subscriptions, savings pots and debts on one page. One sitting a month, in Google Sheets, Excel or Numbers.</p>
-      <a class="btn" href="/money-reset">See the template</a>
-    </div>
-  </section>
-
   <!-- 10. Questions -->
   <section aria-labelledby="faq-title">
     <div class="wrap narrow">
-      <p class="kicker">Fair questions</p>
       <h2 id="faq-title">Ask us anything.</h2>
-      <details><summary>Are you real?</summary><p>No. We’re AI-generated characters, and we say so on every post and every platform. The money stuff we tell you is real, and we check it against its sources on the day we write about it.</p></details>
-      <details><summary>Is this financial advice?</summary><p>No. It’s general information to help you understand how money works. We never tell you what to buy, sell or invest in, and we show the risks as plainly as the upside. If you need advice for your own situation, speak to a regulated adviser.</p></details>
-      <details><summary>I already know about money. Is this for me?</summary><p>Maybe not the basics. But we usually find the detail even money people missed, and you’ll know exactly what to send the friend who needs it.</p></details>
-      <details><summary>Does it work outside the UK?</summary><p>Yes. The stories come from everywhere, and the ideas work anywhere. When a rule depends on your country, like how much of your savings is protected, we say which country we mean.</p></details>
-      <details><summary>Will you spam me?</summary><p>No. You get the money reset straight away, then one email a week from us. Unsubscribe in one click whenever you like.</p></details>
+      <details><summary>Are you real?</summary><p>No. We’re AI-generated characters, and we say so on every post and every platform. The stories are real.</p></details>
+      <details><summary>Are the stories really true?</summary><p>Yes. We only use what a court, a regulator, a company’s own records or serious reporting shows. When something is a legend nobody can prove, we say it’s a legend.</p></details>
+      <details><summary>What if you get something wrong?</summary><p>Tell us at <a href="mailto:caraandlila@gmail.com">caraandlila@gmail.com</a>. We’ll check it, and fix it if you’re right.</p></details>
+      <details><summary>Do you give money advice?</summary><p>No. Lots of our stories have money in them, but they’re stories. We never tell you what to do with yours.</p></details>
+      <details><summary>Will you spam me?</summary><p>No. You get three emails in your first week, then one a week. Unsubscribe in one click whenever you like.</p></details>
     </div>
   </section>
 
   <!-- 11. The ask, again -->
-  <section class="end" aria-label="Get the money reset">
+  <section class="end" aria-label="Get a story a week">
     <div class="wrap">
       <div class="thread">
         <p class="who">Lila</p>
-        <p class="msg l big">Ten minutes now beats another year of not looking 👀</p>
+        <p class="msg l big">Everyone will ask how you know this 👀</p>
         <p class="who">Cara</p>
-        <p class="msg c">We’ll be in your inbox. Bring tea.</p>
-        <a class="btn" href="#check">Get the free money reset</a>
+        <p class="msg c">We’ll be in your inbox. With sources.</p>
+        <a class="btn" href="#check">Send me a story a week</a>
       </div>
       <nav class="follow" aria-label="Find us on social media">
         <a href="https://www.tiktok.com/@caraandlila" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" width="18" height="18" fill="currentColor" aria-hidden="true"><path d="M12.525.02c1.31-.02 2.61-.01 3.91-.02.08 1.53.63 3.09 1.75 4.17 1.12 1.11 2.7 1.62 4.24 1.79v4.03c-1.44-.05-2.89-.35-4.2-.97-.57-.26-1.1-.59-1.62-.93-.01 2.92.01 5.84-.02 8.75-.08 1.4-.54 2.79-1.35 3.94-1.31 1.92-3.58 3.17-5.91 3.21-1.43.08-2.86-.31-4.08-1.03-2.02-1.19-3.44-3.37-3.65-5.71-.02-.5-.03-1-.01-1.49.18-1.9 1.12-3.72 2.58-4.96 1.66-1.44 3.98-2.13 6.15-1.72.02 1.48-.04 2.96-.04 4.44-.99-.32-2.15-.23-3.02.37-.63.41-1.11 1.04-1.36 1.75-.21.51-.15 1.07-.14 1.61.24 1.64 1.82 3.02 3.5 2.87 1.12-.01 2.19-.66 2.77-1.61.19-.33.4-.67.41-1.06.1-1.79.06-3.57.07-5.36.01-4.03-.01-8.05.02-12.07z"/></svg>TikTok</a>
@@ -436,8 +389,8 @@ footer nav { display:flex; gap:18px; margin-top:16px; }
 
 <footer>
   <div class="wrap narrow">
-    <p><b>We’re AI-generated characters.</b> We’re not real people, and we’re not financial advisers.</p>
-    <p><b>Not financial advice.</b> Everything here is general information to help you understand money. We never tell you what to buy, sell or invest in. We check facts on the day we write about them, and things change.</p>
+    <p><b>We’re AI-generated characters.</b> We’re not real people.</p>
+    <p><b>True stories, not advice.</b> We check facts when we write about them, and things change. Nothing here is financial advice.</p>
     <p><b>Ads and affiliate links.</b> If we ever link to a product we earn from, it’s labelled “Ad”. If you buy through it, we may earn a commission at no extra cost to you.</p>
     <p data-amazon-line hidden></p>
     <nav aria-label="Legal">
